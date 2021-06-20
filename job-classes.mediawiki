@@ -9,7 +9,6 @@
 * [[Black Mage]]  - Uses magic to harm enemies
 * [[Black Wizard]]
 * [[Blacksmith]]
-
 * [[Blue Mage]] - Learns enemy skills
 * [[Chemist]] - Uses items more effectively
 * [[Dancer]] - Dances to cause effects
@@ -18,32 +17,27 @@
 * [[Devout]]
 * [[Divine Knight]]
 * [[Dragon Knight/Dragoon]]
-
 * [[Dragoon]] - Uses spears and jump attacks
 * [[Elementalist]]
+* [[Engineer]]
 * [[Farmer]]
-
 * [[Festival-Goer]]
 * [[Fighter]] - Physical fighter who uses various attacks.
 * [[Gadgeteer]]
 * [[Gambler]] - Abilities are based on chance
 * [[Geomancer]] - Uses spells related to battlefield
 * [[Gladiator]]
-* [[Green Mage]]
 * [[Gun Mage]]
 * [[Gunner]] - Uses rifles or pistols
-* [[Heritor]]
 * [[Hermetic]]
 * [[Holy Knight]]
 * [[Hunter]]
 * [[Illusionist]]
-* [[Judgemaster]]
 * [[Juggler]]
 * [[Knight]] - Physical class that relies exclusively on high defense and attack.
 * [[Lady Luck]]
 * [[Lanista]]
-* [[Machina Maw]]
-* [[Machinist/Engineer]]
+* [[Machinist]]
 * [[Magic Knight]] - Combines black magic and physical attacks
 * [[Magus]]
 * [[Mascot]]
@@ -65,24 +59,23 @@
 * [[Oracle]]
 * [[Orator/Mediator]]
 * [[Paladin]] - Combines physical strength with white magic and can cover allies.
-
 * [[Pirate]]
 * [[Puppetmaster]]
 * [[Rancher]]
 * [[Ranger]]
 * [[Raptor]]
 * [[Ravager]]
-* [[Red Mage - Can cast white and black magic]]
+* [[Red Mage]] - Can cast white and black magic
 * [[Red Wizard]]
 * [[Runeseeker]]
 * [[Sage]]
-* [[Samurai - Throws money at enemy to cause damage]]
-* [[Scholar - Can look at enemy statistics]]
+* [[Samurai]] - Throws money at enemy to cause damage
+* [[Scholar]] - Can look at enemy statistics
 * [[Seer]]
 * [[Pirate]]
 * [[Skyseer/Heaven Knight]]
 * [[Sniper]]
-* [[Soldier - Sword user who reduces enemy stats.]]
+* [[Soldier]] - Sword user who reduces enemy stats.
 * [[Solider]]
 * [[Sorceror]]
 * [[Spellblade]]
@@ -102,7 +95,7 @@
 * [[White Monk]]
 * [[White Wizard]]
 * [[Wizard]]
---
+----
 * [[Ballista]]
 * [[Canonneer]]
 * [[Corsair]]
