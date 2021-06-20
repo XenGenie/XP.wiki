@@ -1,6 +1,6 @@
 * [[Introduction]]
 * [[Purpose]]
-** [[Experience Points]]
+** [[Experience Points ((XP))]]
 * [[App Structure]]
 ** [[Home]]
 ** [[Tasks]]
