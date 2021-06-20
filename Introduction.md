@@ -1,1 +1,1 @@
-XP is an easy to use app that rewards experience points(XP) for completing tasks. Gain levels by collecting XP. As you gain levels, your skills for   selected [[job classes]] also rise.
+XP is an easy to use app that rewards experience points(XP) for completing tasks. Gain levels by collecting XP. Unlock skills from [[job classes]] as you gain levels.
