@@ -51,11 +51,8 @@
 * [[Monk/Champion]]
 * [[Morpher]]
 * [[Mystic/Oracle]]
-* [[Necromancer]]
-* [[Netherseer/Hell Knight]]
+
 * [[Ninja]] - Throws items to cause damage
-* [[Ninja/Assassin]]
-* [[Onion Knight]]  - has no abilities, but can equip special equipment and various abilities based on other jobs.
 * [[Oracle]]
 * [[Orator/Mediator]]
 * [[Paladin]] - Combines physical strength with white magic and can cover allies.
@@ -116,6 +113,10 @@
 * [[Priest]]
 * [[Seeq/War-chief]]
 * [[Parivir]]
+* [[Necromancer]]
+* [[Netherseer/Hell Knight]]
+* [[Ninja/Assassin]]
+* [[Onion Knight]]  - has no abilities, but can equip special equipment and various abilities based on other jobs.
 
 * [[Psychicer]]
 * [[Songstress]]
