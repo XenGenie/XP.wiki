@@ -4,3 +4,5 @@
 ** [[Home]]
 ** [[Tasks]]
 ** [[Family]]
+** [[Calendar]]
+** [[Notifications]]
