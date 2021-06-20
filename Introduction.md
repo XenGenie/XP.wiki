@@ -1,1 +1,1 @@
-XP is a super fun and easy to use app that rewards [[experience points]] ([[XP]]), [[ability points]] ([[AP]]), and [[currency points]] ([[CP]]) for completing tasks. Gain levels, achieve[[job classes]], unlock abilities, and redeem [[rewards]] as points accumulate.
+XP is a super fun and easy to use app that rewards [[experience points]] ([[XP]]), [[ability points]] ([[AP]]), and [[currency points]] ([[CP]]) for completing tasks. Gain levels, achieve [[job classes]], unlock abilities, and redeem [[rewards]] as points accumulate.
