@@ -3,7 +3,7 @@
 ** [[Experience Points (XP)]]
 *** [[Gain Levels]]
 ** [[Ability Points (AP)]]
-*** Abilities
+*** [[Abilities]]
 ** [[Currency Points (CP)]]
 *** [[Rewards]]
 * [[App Structure]]
