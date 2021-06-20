@@ -11,7 +11,7 @@
 
 * [[Achievements]]
 ** [[Experience Points (XP)]]
-*** [[Gain Levels]]
+*** Gain [[Levels]]
 ** [[Ability Points (AP)]] 
 *** Unlock [[Abilities]]
 ** [[Currency Points (CP)]]
