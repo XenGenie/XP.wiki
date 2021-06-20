@@ -1,8 +1,11 @@
 * [[Introduction]]
 * [[Purpose]]
 ** [[Experience Points (XP)]]
+*** [[Gain Levels]]
 ** [[Ability Points (AP)]]
+*** Abilities
 ** [[Currency Points (CP)]]
+*** [[Rewards]]
 * [[App Structure]]
 ** [[Home]]
 ** [[Tasks]]
