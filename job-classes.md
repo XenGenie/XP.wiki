@@ -5,9 +5,9 @@
 * [[Archer - Uses bows and arrows]]
 * [[Archer/Ballista]]
 * [[Arithmetician/Calculator]]
-* [[Bard - Sings to cause effects]]
-* [[Beastmaster - Controls other monsters]]
-* [[Berserker - Acts uncontrollably]]
+* [[Bard]] - Sings to cause effects
+* [[Beastmaster]] - Controls other monsters
+* [[Berserker]] - Acts uncontrollably
 * [[Bishop]]
 * [[Black Belt]]
 * [[Black Mage - Uses magic to harm enemies]]
