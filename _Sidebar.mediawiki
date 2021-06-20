@@ -1,12 +1,6 @@
 === Table of Contents ===
 * [[Introduction]]
 * [[Purpose]]
-** [[Experience Points (XP)]]
-*** [[Gain Levels]]
-** [[Ability Points (AP)]]
-*** [[Unlock Abilities]]
-** [[Currency Points (CP)]]
-*** [[Redeem Rewards]]
 * [[App Structure]]
 ** [[Home]]
 ** [[Tasks]]
@@ -15,6 +9,10 @@
 ** [[Notifications]]
 
 
-* [[Abilities]]
 * [[Achievements]]
-* [[Accessories]]
+** [[Experience Points (XP)]]
+*** [[Gain Levels]]
+** [[Ability Points (AP)]] 
+*** Unlock [[Abilities]]
+** [[Currency Points (CP)]]
+*** Redeem [[Accessories]]
