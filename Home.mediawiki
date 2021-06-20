@@ -1,4 +1,4 @@
-__Welcome to the XP wiki!
+= Welcome to the XP wiki! =
 
 Let’s see how far we get with this - documentation first.
 
