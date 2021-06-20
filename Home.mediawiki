@@ -3,5 +3,3 @@
 Let’s see how far we get with this - documentation first.
 
 [[Table of Contents]]
-
-{{:Table of Contents}}
