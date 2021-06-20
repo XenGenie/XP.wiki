@@ -5,7 +5,7 @@
 ** [[Ability Points (AP)]]
 *** [[Unlock Abilities]]
 ** [[Currency Points (CP)]]
-*** [[Rewards]]
+*** [[Redeem Rewards]]
 * [[App Structure]]
 ** [[Home]]
 ** [[Tasks]]
