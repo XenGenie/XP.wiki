@@ -1,0 +1,2 @@
+Whenever an achievement is complete, you’ll gain a set amount of Ability points. 
+Accumulate Ability points To unlock different [[abilities]]. Ability points are a use it or lose it type of point an they will expire after a set amount of time.
