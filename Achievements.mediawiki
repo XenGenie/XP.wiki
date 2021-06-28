@@ -1,0 +1,4 @@
+Achievements are tasks that are assigned a given amount of:
+* [[Experience Points (XP)]]
+* [[Ability Points (AP)]]
+* [[Currency Points (CP)]]
