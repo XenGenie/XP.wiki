@@ -16,3 +16,4 @@
 *** Unlock [[Abilities]]
 ** [[Currency Points (CP)]]
 *** Redeem [[Accessories]]
+** [[Magic Points (MP)]] 
