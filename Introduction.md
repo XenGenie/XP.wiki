@@ -4,47 +4,47 @@ XP is your family's chore app - gamified! A super fun and easy to use app that r
 Prototype
 ## Pages
 * Home
-  * Posts
+  * [[Posts]]
     * Area for discussion
-  * Activities
+  * [[Activities]]
     * List of things happening such as badges, accessories purchased, or abilities gained.
-  * Notifications
+  * [[Notifications]]
     * Important notifications such as upcoming achievements, abilities at risk of expiring.
-* Accessories (Savings Goals)
+* [[Accessories]] (Savings Goals)
   * A shop of assortments and accessories for purchase with Gold Points
   * Most rewards with a real world monetary value should be listed here.
   * Other non tangible items like HP potions and MP ethers are also available.
-* Achievements (Chores)
+* [[Achievements]] (Chores)
   * This is where all the chores, or rather achievements are listed.
 Upon completing an achievement, points are rewarded in the form of: XP, GP, & AP 
-* Abilities
+* [[Abilities]]
   * Abilities are privileges that can be earned such as playdate or video game time etc.
   * List of Abilities are listed here, greyed out if locked with a progress bar until fully unlocked.
 Upon unlocking the ability, it may unlock a spell, item, privilege that can be used to claim the ability.
-* Badges
+* [[Badges]]
   * Badges are meant to be displayed on the users profile and represent reaching a monumental milestone.
 * Family / Party
   * A leaderboard of everyone's statistics.
-* Calendar
+* [[Calendar]]
   * A calendar of the achievements.6
 
 Point System
-XP - Experience Points
+* [[XP - Experience Points]]
 XP is gained by accomplishing achievements .
 Levels increase after gaining enough XP.
-AP - Ability Points
+* [[AP - Ability Points]]
 Ability Points are also rewarded through achievements and unlock abilities by how much is earned in a given timeframe.
 X earned AP in last 1/7/14/30/60/90/180/365 days, 
-GP - Gold Points
+* [[GP - Gold Points]]
 Rewarded like the other points, Gold points are the monetary value of the system and can be given, spent, and fined.
-HP - Health Points
+* [[HP - Health Points]]
 Health Points increase as levels are gained. 
 Different types of achievements require a number of HP upon completion. 
 HP is helpful to indicate how much stamina a user may have to complete achievements. 
 When Health Points reach 0, it's meant to indicate a timeout to reheal.
 Potions can be given to help heal and encourage
 Empty Potion bottles can be returned and sold back to the shop for extra GP
-MP - Magic Points
+* [[MP - Magic Points]]
 Magic points also increase by using levels.
 MP is spent in order to cast spells that can be learned.
 MP slowly replenishes over time, but can also be repaired by buying/using an ether, or other items.
