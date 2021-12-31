@@ -29,15 +29,15 @@ Upon unlocking the ability, it may unlock a spell, item, privilege that can be u
   * A calendar of the achievements.6
 
 Point System
-* [[XP - Experience Points]]
+* [[Experience Points (XP)]]
 XP is gained by accomplishing achievements .
 Levels increase after gaining enough XP.
-* [[AP - Ability Points]]
+* [[Ability Points (AP)]]
 Ability Points are also rewarded through achievements and unlock abilities by how much is earned in a given timeframe.
 X earned AP in last 1/7/14/30/60/90/180/365 days, 
-* [[GP - Gold Points]]
+* [[Gold Points (GP)]]
 Rewarded like the other points, Gold points are the monetary value of the system and can be given, spent, and fined.
-* [[HP - Health Points]]
+* [[Health Points (HP)]]
 Health Points increase as levels are gained. 
 Different types of achievements require a number of HP upon completion. 
 HP is helpful to indicate how much stamina a user may have to complete achievements. 
