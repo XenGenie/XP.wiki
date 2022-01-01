@@ -3,7 +3,7 @@ XP is your family's chore app - gamified! A super fun and easy to use app that r
 # XP
 Prototype
 ## Pages
-* Home
+* [[Home]]
   * [[Posts]]
     * Area for discussion
   * [[Activities]]
@@ -16,7 +16,7 @@ Prototype
   * Other non tangible items like HP potions and MP ethers are also available.
 * [[Achievements]] (Chores)
   * This is where all the chores, or rather achievements are listed.
-Upon completing an achievement, points are rewarded in the form of: XP, GP, & AP 
+  * Upon completing an achievement, points are rewarded in the form of: XP, GP, & AP
 * [[Abilities]]
   * Abilities are privileges that can be earned such as playdate or video game time etc.
   * List of Abilities are listed here, greyed out if locked with a progress bar until fully unlocked.
@@ -34,13 +34,13 @@ XP is gained by accomplishing achievements .
 Levels increase after gaining enough XP.
 * [[Ability Points (AP)]]
 Ability Points are also rewarded through achievements and unlock abilities by how much is earned in a given timeframe.
-X earned AP in last 1/7/14/30/60/90/180/365 days, 
+X earned AP in last 1/7/14/30/60/90/180/365 days,
 * [[Gold Points (GP)]]
 Rewarded like the other points, Gold points are the monetary value of the system and can be given, spent, and fined.
 * [[Health Points (HP)]]
-Health Points increase as levels are gained. 
-Different types of achievements require a number of HP upon completion. 
-HP is helpful to indicate how much stamina a user may have to complete achievements. 
+Health Points increase as levels are gained.
+Different types of achievements require a number of HP upon completion.
+HP is helpful to indicate how much stamina a user may have to complete achievements.
 When Health Points reach 0, it's meant to indicate a timeout to reheal.
 Potions can be given to help heal and encourage
 Empty Potion bottles can be returned and sold back to the shop for extra GP
@@ -49,9 +49,7 @@ Magic points also increase by using levels.
 MP is spent in order to cast spells that can be learned.
 MP slowly replenishes over time, but can also be repaired by buying/using an ether, or other items.
 
-
-
-JOB SYSTEM
+[[Job System]]
 Various achievements are categorized under different job classes.
 As Experience Points are gained, so does your job class level increase.
 As levels are gained through the job class, more things such as achievements, abilities, accessories, badges, and spells unlock,
