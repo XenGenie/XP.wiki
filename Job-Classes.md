@@ -51,7 +51,6 @@
 * [[Monk/Champion]]
 * [[Morpher]]
 * [[Mystic/Oracle]]
-
 * [[Ninja]] - Throws items to cause damage
 * [[Oracle]]
 * [[Orator/Mediator]]
@@ -117,7 +116,6 @@
 * [[Netherseer/Hell Knight]]
 * [[Ninja/Assassin]]
 * [[Onion Knight]]  - has no abilities, but can equip special equipment and various abilities based on other jobs.
-
 * [[Psychicer]]
 * [[Songstress]]
 * [[Viking]]
