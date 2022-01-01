@@ -1,7 +1,9 @@
 Every Achiever has an MP Bar:
- [MP:0==========100%]
- [MP:0=====-----50%]
- [MP:0=---------10%]
+```
+[MP:0==========100%]
+[MP:0=====-----50%]
+[MP:0=---------10%]
+```
 The magic bar is what is responsible for HOW MUCH an achiever can reward themselves with abilities. 
 
 
