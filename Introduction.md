@@ -1,4 +1,4 @@
-XP is your family's chore app - gamified! A super fun and easy to use app that rewards [[experience points (XP)]], [[ability points (AP)]], and [[currency/cash points (CP)]] for completing [[achievements]]. [[Gain levels]], achieve [[job classes]], unlock [[abilities]], and redeem [[accessories]] as your points accumulate.
+XP is your family's chore app - gamified! A super fun and easy to use app that rewards [[experience points (XP)]], [[ability points (AP)]], and [[Gold points (CP)]] for completing [[achievements]]. [[Gain levels]], achieve [[job classes]], unlock [[abilities]], and redeem [[accessories]] as your points accumulate.
 
 # XP
 Prototype
