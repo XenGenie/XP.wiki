@@ -1,6 +1,6 @@
 #### Table of Contents
 ---
-[[Home]]
+[[Home]] - See [[Pages]]
 1. Start Screen
 	* [[Loading Screen(s)]]
 	* [[Login]] / [[Log Out]]
