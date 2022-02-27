@@ -4,18 +4,6 @@
 
 
 
-# [[About Job Classes]]
-Various [[achievements]] are categorized under different job classes.
-As Experience Points are gained, so does your job class level increase.
-As levels are gained through the job class, more things such as [[achievements]], abilities, accessories, badges, and spells unlock,
-The higher the level in the job class, the better the reward points can be.
-
-Non Tangible Items / Spells / Skills
-Potion
-Ether
-Point Multiplier
-
-
 # Pages
   * [[Posts]]
     * Area for discussion
@@ -40,3 +28,14 @@ Upon unlocking the ability, it may unlock a spell, item, privilege that can be u
   * A leaderboard of everyone's statistics.
 * [[Calendar]]
   * A calendar of the [[achievements]]
+
+# [[About Job Classes]]
+Various [[achievements]] are categorized under different job classes.
+As Experience Points are gained, so does your job class level increase.
+As levels are gained through the job class, more things such as [[achievements]], abilities, accessories, badges, and spells unlock,
+The higher the level in the job class, the better the reward points can be.
+
+Non Tangible Items / Spells / Skills
+Potion
+Ether
+Point Multiplier
