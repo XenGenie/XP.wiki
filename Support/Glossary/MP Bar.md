@@ -4,7 +4,7 @@ Every Achiever has an MP Bar:
 [MP:0=====-----50%]
 [MP:0=---------10%]
 ```
-The magic bar is what is responsible for HOW MUCH an achiever can reward themselves with abilities. 
+The magic bar is what is responsible for HOW MUCH an achiever can reward themselves with [[abilities]]. 
 
 
 Upon unlocking an [[ability]], you are able to use MP to [[cast]] that [[ability]].

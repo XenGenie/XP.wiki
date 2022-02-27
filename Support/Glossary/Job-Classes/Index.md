@@ -24,7 +24,7 @@
 * [[Festival-Goer]]
 * [[Fighter]] - Physical fighter who uses various attacks.
 * [[Gadgeteer]]
-* [[Gambler]] - Abilities are based on chance
+* [[Gambler]] - [[Abilities]] are based on chance
 * [[Geomancer]] - Uses spells related to battlefield
 * [[Gladiator]]
 * [[Gun Mage]]
@@ -115,7 +115,7 @@
 * [[Necromancer]]
 * [[Netherseer/Hell Knight]]
 * [[Ninja/Assassin]]
-* [[Onion Knight]] - has no abilities, but can equip special equipment and various abilities based on other jobs.
+* [[Onion Knight]] - has no [[abilities]], but can equip special equipment and various [[abilities]] based on other jobs.
 * [[Psychicer]]
 * [[Songstress]]
 * [[Viking]]
