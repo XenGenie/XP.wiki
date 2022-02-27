@@ -2,32 +2,7 @@
 
 
 
-# The Point System
-* [[Experience Points (XP)]]
-Experience points are points quantified to represent time spent behind a task. To keep things simple - we roughly estimate 1 Minute to = 10XP. This makes 5min tasks worth 50XP, 15mins/150XP, 30mins/300XP, 60mins/600XP. This is really to just get a base XP for each task as there are modifiers that determine the final XP rewarded. 
 
-* [[Ability Points (AP)]]
-Ability Points are also rewarded through [[achievements]], and determined by how much is earned in a given timeframe will unlock different abilities throughout XP.
-
-i.e
-* "you've earned #AP in the last..."
-	* 1 / 7 / 14 / 30 / 60 / 90 / 180 / 365 days
-	* day/week/bi-week/month/bi-month/tri-month/half-year/year
-
-* [[Gold Points (GP)]]
-Rewarded like the other points, Gold points are the monetary value of the system and can be given, spent, and fined.
-
-* [[Health Points (HP)]]
-Health Points increase as levels are gained.
-Different types of [[achievements]] require a number of HP upon completion.
-HP is helpful to indicate how much stamina a user may have to complete [[achievements]].
-When Health Points reach 0, it's meant to indicate a timeout to reheal.
-Potions can be given to help heal and encourage. Empty Potion bottles can be returned and sold back to the shop for extra GP
-
-* [[Magic Points (MP)]]
-Magic points also increase by level upgrades.
-MP is spent in order to cast spells that can be learned.
-MP slowly replenishes over time, but can also be repaired by buying/using an ether, or other items.
 
 # [[About Job Classes]]
 Various [[achievements]] are categorized under different job classes.

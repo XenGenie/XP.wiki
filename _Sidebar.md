@@ -1,12 +1,16 @@
 #### Table of Contents
 ---
-[[Home|App]]
+[[Home]]
 1. Start Screen
 	* [[Loading Screen(s)]]
 	* [[Login]] / [[Log Out]]
 	* [[Settings]]
 2. [[Switch Profile]]
-3. My Portal
+3. [[XP Membership]]
+4. [[XP Settings]]
+5. [[XP Support]]
+6. [[About XP]]
+7. My Portal
 	* User Menu
 		* [[Talk]]
 			* [[Posts]]
@@ -44,9 +48,5 @@
 		* [[Swamp]]
 		* [[Ice Fortress]]
 	* The Dungeon
-	* [[Shop]]
-4. [[XP Membership]]
-5. [[XP Settings]]
-6. [[XP Support]]
-7. [[About XP]]
+
 
