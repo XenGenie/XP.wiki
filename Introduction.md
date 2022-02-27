@@ -5,8 +5,8 @@ Prototype
 ## Pages
 * [[Home]]
 	* [[Start Screen]]
-		* [[Start Screen / Login]]
-		* [[Start Screen / Settings]]
+		* [[Start-Screen/Login]]
+		* [[ Settings]]
 		* [[Log Out]]
 	* [[Switch Profile]]
 	* [[My Portal]]
