@@ -1,9 +1,29 @@
-XP is your family's chore app - gamified! A super fun and easy to use app that rewards [[experience points (XP)]], [[ability points (AP)]], and [[gold points (GP)]] for completing [[achievements]]. [[Gain levels]], achieve [[job classes]], unlock [[abilities]], and redeem [[accessories]] as your points accumulate.
+XP is our family's chore app - gamified! A super easy and fun to use app that rewards [[experience points (XP)]], [[ability points (AP)]], and [[gold points (GP)]] for completing [[Achievements]]. [[Gain levels]], achieve [[job classes]], unlock [[Abilities]], and redeem [[Accessories]] as your points accumulate.
 
 # XP
 Prototype
 ## Pages
 * [[Home]]
+	* [[Start Screen]]
+		* [[Start Screen / Login]]
+		* [[Start Screen / Settings]]
+		* [[Log Out]]
+	* [[Switch Profile]]
+	* [[My Portal]]
+		* [[My Portal / Member Dashboard]]
+			* [[Abilities]]
+			* [[Achievements]]
+			* [[Accessories]]
+			* [[Index|Job Classes]]
+		* [[My Portal / Shop]]
+		* [[My Portal / Party]]
+		* [[Quest Log]]
+	* [[XP Membership]]
+	* [[XP Settings]]
+	* [[XP Support]]
+	* [[About XP]]
+	* [[Referral Bonuses]]
+
   * [[Posts]]
     * Area for discussion
   * [[Activities]]
@@ -26,13 +46,13 @@ Upon unlocking the ability, it may unlock a spell, item, privilege that can be u
 * Family / Party
   * A leaderboard of everyone's statistics.
 * [[Calendar]]
-  * A calendar of the achievements.6
+  * A calendar of the achievements
 
 ## Point System
 * [[Experience Points (XP)]]
 * [[Ability Points (AP)]]
 Ability Points are also rewarded through achievements and unlock abilities by how much is earned in a given timeframe.
-X earned AP in last 1/7/14/30/60/90/180/365 days,
+X earned AP in last 1/7/14/30/60/90/180/365 days
 * [[Gold Points (GP)]]
 Rewarded like the other points, Gold points are the monetary value of the system and can be given, spent, and fined.
 * [[Health Points (HP)]]
@@ -47,7 +67,7 @@ Magic points also increase by using levels.
 MP is spent in order to cast spells that can be learned.
 MP slowly replenishes over time, but can also be repaired by buying/using an ether, or other items.
 
-## [[Job System]]
+## [[About Job Classes]]
 Various achievements are categorized under different job classes.
 As Experience Points are gained, so does your job class level increase.
 As levels are gained through the job class, more things such as achievements, abilities, accessories, badges, and spells unlock,

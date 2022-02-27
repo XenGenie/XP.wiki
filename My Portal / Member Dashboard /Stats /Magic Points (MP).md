@@ -1,0 +1,1 @@
+Magic Points are used to cast an [[ability]]. Each [[Achiever]] has a [[MP Bar]] which only allows for so many Magic Points to be used in a day. Magic Points replenish at a rate that is set by the [[Achievement Master]]. [[Elixirs]] can be bought with [[CP]] that will restore some MP points.

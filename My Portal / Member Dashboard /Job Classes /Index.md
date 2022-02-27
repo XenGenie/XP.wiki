@@ -6,7 +6,7 @@
 * [[Bard]] - Sings to cause effects
 * [[Beastmaster]] - Controls other monsters
 * [[Berserker]] - Acts uncontrollably
-* [[Black Mage]]  - Uses magic to harm enemies
+* [[Black Mage]] - Uses magic to harm enemies
 * [[Black Wizard]]
 * [[Blacksmith]]
 * [[Blue Mage]] - Learns enemy skills
@@ -115,7 +115,7 @@
 * [[Necromancer]]
 * [[Netherseer/Hell Knight]]
 * [[Ninja/Assassin]]
-* [[Onion Knight]]  - has no abilities, but can equip special equipment and various abilities based on other jobs.
+* [[Onion Knight]] - has no abilities, but can equip special equipment and various abilities based on other jobs.
 * [[Psychicer]]
 * [[Songstress]]
 * [[Viking]]
