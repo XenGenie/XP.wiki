@@ -1,4 +1,4 @@
-XP
+XP App
 ============
 
 Do-it-for-the-XP!
