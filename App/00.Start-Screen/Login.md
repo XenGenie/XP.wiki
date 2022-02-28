@@ -4,14 +4,12 @@
 ---------------
 
 ```mermaid
-flowchart TD
+graph TD
   A[Click Start XP] --> B{New User?}
   B -- No ----> E[Login]    
   B -- Yes --> C[Create Account]
   C --> D[Onboard User]
-  D --> E
-  
-
+  D --> E 
 ```
 
 Username OR Email
