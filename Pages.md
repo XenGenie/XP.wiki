@@ -4,7 +4,7 @@
 		* [[Talk]]
 			* Launches Modal to make [[Posts]]
 				* Area for discussion
-				* A wall of all the users posts. 
+				* A wall of all the users [[posts]]. 
 		* [[My Goods]]
 			* Inventory Screen
 		* [[My Abilities]]
