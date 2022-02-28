@@ -3,7 +3,7 @@
 
 ---------------
 
-```mermaid
+```mermaid 
 graph TD
   A[Click Start XP] --> B{New User?}
   B -- No ----> E[Login]    
