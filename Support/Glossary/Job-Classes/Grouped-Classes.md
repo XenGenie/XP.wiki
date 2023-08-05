@@ -2,8 +2,15 @@ This document provides an organized overview of the various job classes in the g
 
 * **Basic Classes**
   * **Warrior** 
-    * Unlocks at Level 5: [[Samurai]], [[Viking]], [[Rune Fencer]]
-    * Unlocks at Level 10 by combining with other classes: [[Dragoon]] (Warrior + Monk), [[Dark Knight]] (Warrior + Black Mage)
+    * Basic (Level 5): [[Samurai]], [[Viking]], [[Rune Fencer]]
+    * Intermediate (Level 10): [[Dragoon]] (Warrior + Monk), [[Dark Knight]] (Warrior + Black Mage)
+    * Advanced (Level 15): 
+    * Specialist (Level 20): 
+    * Expert (Level 25): 
+    * Master (Level 30): 
+    * Legendary (Level 35): 
+    * Epic (Level 40): 
+    * Ultimate (Level 50): 
 
   * **Monk** 
     * Unlocks at Level 5: [[Master Monk]]
