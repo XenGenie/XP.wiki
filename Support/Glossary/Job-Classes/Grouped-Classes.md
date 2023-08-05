@@ -5,138 +5,116 @@
   * [[Scout]]
   * [[Apprentice]]
 
-* **Intermediate Class Group**
-  * [[White Mage]]
-  * [[Green Mage]]
-  * [[Warrior]]
-  * [[Thief]]
-  * [[Ranger]]
+* **Warrior Class Tree**
+  * **Basic Warrior Classes**
+    * [[Fighter]]
+    * [[Gladiator]]
+  * **Advanced Warrior Classes**
+    * [[Master]]
+    * [[Knight]]
+    * [[Soldier]]
+    * [[Samurai]]
+    * [[Parivir]]
+  * **Master Warrior Classes**
+    * [[Master Monk]]
+    * [[Sword Saint/Holy Swordsman]]
+    * [[Warrior/Champion]]
+  * **Specialized Warrior Classes**
+    * [[Dark Knight]]
+    * [[Defender]]
+    * [[Divine Knight]]
+    * [[Dragon Knight/Dragoon]]
+    * [[Fell Knight/Dark Knight]]
+    * [[Holy Knight]]
+    * [[Magic Knight]]
+    * [[Netherseer/Hell Knight]]
+    * [[Paladin]]
+    * [[Ravager]]
+    * [[Rune Knight]]
+    * [[Templar]]
+    * [[Warrior of Light]]
 
-* **Advanced Class Group**
-  * [[Scholar]]
-  * [[Knight]]
-  * [[Alchemist]]
-  * [[Adventurer]]
+* **Magic Class Tree**
+  * **Basic Magic Users**
+    * [[Black Mage]]
+    * [[White Mage]]
+    * [[Red Mage]]
+    * [[Blue Mage]]
+  * **Advanced Magic Users**
+    * [[Black Wizard]]
+    * [[White Wizard]]
+    * [[Red Wizard]]
+    * [[Devout]]
+  * **Specialized Magic Users**
+    * [[Elementalist]]
+    * [[Geomancer]]
+    * [[Illusionist]]
+    * [[Mystic/Oracle]]
+    * [[Oracle]]
+    * [[Seer]]
+    * [[Skyseer/Heaven Knight]]
+    * [[Time Mage]]
+    * [[Necromancer]]
+    * [[Psychicer]]
+    * [[Sorcerer]]
+    * [[Warlock]]
+    * [[Warmage]]
+    * [[Witch of the Coven]]
 
-* **Specialist Class Group**
-  * [[Black Mage]]
-  * [[Monk]]
-  * [[Geomancer]]
-  * [[Beastmaster]]
+* **Ranged Class Tree**
+  * **Basic Ranged Classes**
+    * [[Archer]]
+  * **Gun Users**
+    * [[Gunner]]
+    * [[Flintlock]]
+    * [[Fusilier]]
+    * [[Gun Mage]]
+  * **Specialized Ranged Classes**
+    * [[Sniper]]
+    * [[Ballista]]
+    * [[Canonneer]]
+    * [[Sniper/Assassin]]
 
-* **Expert Class Group**
-  * [[Time Mage]]
-  * [[Berserker]]
-  * [[Bard]]
-  * [[Dragoon]]
+* **Artisan Class Tree**
+  * **Basic Crafters and Artisans**
+    * [[Alchemist]]
+    * [[Arcanist]]
+    * [[Blacksmith]]
+    * [[Tailor]]
+    * [[Tinker]]
+  * **Specialized Crafters**
+    * [[Chemist]]
+    * [[Engineer]]
+    * [[Machinist]]
+    * [[Gadgeteer]]
+    * [[Miller]]
 
-* **Master Class Group**
-  * [[Blue Mage]]
-  * [[Samurai]]
-  * [[Necromancer]]
-  * [[Ninja]]
+* **Beast Class Tree**
+  * **Basic Beast Handlers**
+    * [[Animist]]
+    * [[Beastmaster]]
+  * **Advanced Beast Handlers**
+    * [[Rancher]]
+    * [[Wildkeeper]]
 
-* **Legendary Class Group**
-  * [[Sorcerer]]
-  * [[Dark Knight]]
-  * [[Oracle]]
-  * [[Viking]]
-
-* **Epic Class Group**
-  * [[Red Mage]]
-  * [[Mystic Knight]]
-  * [[Sky Pirate]]
-  * [[Freelancer]]
-
-* **Ultimate Class**
-  * [[Paragon]]
-
-* **Berserker Classes**
-  * [[Berserker]]
-
-* **Ranged Classes**
-  * [[Archer]]
-  * [[Gunner]]
-  * [[Sniper]]
-  * [[Flintlock]]
-  * [[Fusilier]]
-
-* **Magic Users**
-  * [[Black Mage]]
-  * [[White Mage]]
-  * [[Red Mage]]
-  * [[Blue Mage]]
-
-* **Advanced Magic Users**
-  * [[Black Wizard]]
-  * [[White Wizard]]
-  * [[Red Wizard]]
-  * [[Devout]]
-
-* **Specialized Magic Users**
-  * [[Elementalist]]
-  * [[Geomancer]]
-  * [[Illusionist]]
-  * [[Mystic/Oracle]]
-  * [[Oracle]]
-  * [[Seer]]
-  * [[Skyseer/Heaven Knight]]
-  * [[Time Mage]]
-  * [[Necromancer]]
-
-* **Crafters and Artisans**
-  * [[Alchemist]]
-  * [[Arcanist]]
-  * [[Blacksmith]]
-  * [[Tailor]]
-  * [[Tinker]]
-
-* **Specialized Crafters**
-  * [[Chemist]]
-  * [[Engineer]]
-  * [[Machinist]]
-  * [[Gadgeteer]]
-  * [[Miller]]
-
-* **Beast Handlers**
-  * [[Animist]]
-  * [[Beastmaster]]
-  * [[Rancher]]
-
-* **Trade and Commerce**
+* **Trade and Commerce Class Tree**
   * [[Merchant]]
   * [[Farmer]]
   * [[Festival-Goer]]
   * [[Fisherman]]
 
-* **Miscellaneous Classes**
+* **Miscellaneous Class Tree**
   * [[Mime]]
-  * [[Master Monk]]
   * [[Priest]]
   * [[Bishop]]
   * [[Agent]]
-  * [[Psychicer]]
-  * [[Ballista]]
-  * [[Canonneer]]
   * [[Rogue]]
-  * [[Rune Knight]]
   * [[Shaman]]
   * [[Sky Pirate]]
-  * [[Sniper/Assassin]]
-  * [[Sorcerer]]
   * [[Specialist]]
   * [[Spell Fencer]]
   * [[Viking]]
-  * [[Warlock]]
-  * [[Warmage]]
-  * [[Warrior/Champion]]
   * [[Warrior of Light]]
-  * [[Wildkeeper]]
   * [[Windwalker]]
-  * [[Witch of the Coven]]
 
-* **Gun Users**
-  * [[Gun Mage]]
-  * [[Gunner]]
-  * [[Flintlock]]
-  * [[Fusilier]]
+Note that I've removed duplicate classes and placed some classes into more fitting categories.
