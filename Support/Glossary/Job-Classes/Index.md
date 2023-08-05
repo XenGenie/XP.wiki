@@ -88,11 +88,11 @@
 * [[Warrior]]  - Initial sword user class. Known for their high physical strength and durability.
 * [[Berserker]] - Trades control for increased power and speed. Known for their high attack power and reckless behavior.
 * [[White Mage]]  - Uses magic to heal allies. Can restore HP and remove negative status effects.
-* [[White Monk]]
-* [[White Wizard]]
-* [[Wizard]]
-----
-* [[Ballista]]
+* [[White Monk]] - A monk who specializes in healing and support abilities. Can use their spiritual power to heal allies and enhance their abilities.
+* [[White Wizard]] - An advanced form of the White Mage. Can cast more powerful healing spells and has a deeper understanding of white magic.
+* [[Wizard]] - A master of magic. Can cast powerful spells and has a deep understanding of magical theory.
+* [[Ballista]] - Operates siege weapons. Can use large-scale weapons like ballistas to deal heavy damage to enemies.
+* [[Canonneer]] - Specializes in using cannons. Can use their cannons to deal heavy damage from a distance.
 * [[Canonneer]]
 * [[Corsair]]
 * [[Dragonkin/Dragoner]]
