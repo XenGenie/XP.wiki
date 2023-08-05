@@ -18,11 +18,11 @@
 * [[Divine Knight]] - Uses holy power to smite enemies and protect allies.
 * [[Dragon Knight/Dragoon]] - Specializes in jump attacks and dragon slaying.
 * [[Dragoon]] - Uses spears and jump attacks. Known for their high mobility and aerial attacks.
-* [[Elementalist]]
-* [[Engineer]]
-* [[Farmer]]
-* [[Festival-Goer]]
-* [[Fighter]] - Physical fighter who uses various attacks.
+* [[Elementalist]] - Specializes in controlling the elements. Can cast spells related to earth, air, fire, and water.
+* [[Engineer]] - Uses technology to their advantage. Can build and repair machines or gadgets.
+* [[Farmer]] - Specializes in agriculture. Can grow crops and raise animals for resources.
+* [[Festival-Goer]] - Enjoys participating in festivals. Can earn special rewards from festival events.
+* [[Fighter]] - Physical fighter who uses various attacks. Known for their strength and combat skills.
 * [[Gadgeteer]]
 * [[Gambler]] - [[Abilities]] are based on chance
 * [[Geomancer]] - Uses spells related to battlefield
