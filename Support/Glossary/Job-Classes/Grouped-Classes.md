@@ -86,3 +86,22 @@
   * [[Psychicer]] - Uses psychic powers.
   * [[Ballista]] - Operates siege weapons.
   * [[Canonneer]] - Specializes in using cannons.
+  * [[Psychicer]] - Uses psychic powers to manipulate the environment or attack enemies. Known for their mental strength and adaptability.
+  * [[Rikku]] - Specializes in stealing and using items. Known for her agility and ability to utilize various items effectively.
+  * [[Rogue]] - Steals from enemies and uses stealth to avoid attacks. Known for their agility, stealth, and ability to procure items from enemies.
+  * [[Rune Knight]] - Uses ancient runes to cast spells. Known for their deep knowledge of magical runes and ability to use them effectively in battle.
+  * [[Shaman]] - Uses spiritual power to heal allies and harm enemies. Known for their healing abilities and connection with the spiritual world.
+  * [[Sky Pirate]] - Excels at aerial combat and sea-based activities. Known for their ability to navigate, fight, or find treasures.
+  * [[Sniper/Assassin]] - Specializes in long-range attacks. Known for their accuracy, stealth, and ability to eliminate targets from a distance.
+  * [[Sorcerer]] - A master of magic. Known for their ability to cast powerful spells and their deep understanding of magical theory.
+  * [[Specialist]] - A versatile class that can learn and use abilities from various other classes. Known for their adaptability and technical knowledge.
+  * [[Spell Fencer]] - Combines magic with swordplay. Known for their ability to imbue their sword with different magical effects.
+  * [[Viking]] - Excels at sea-based activities. Known for their strength, ability to navigate, fight, or find treasures.
+  * [[Warlock]] - A master of dark magic. Known for their ability to cast powerful spells and manipulate the forces of darkness.
+  * [[Warmage]] - Combines physical attacks with magic. Known for their versatility and ability to adapt to different situations.
+  * [[Warrior/Champion]] - A champion among warriors. Known for their high physical strength and combat skills.
+  * [[Warrior of Light]] - Uses the power of light to smite enemies and protect allies. Known for their high defense and healing abilities.
+  * [[Wildkeeper]] - Specializes in tracking and trapping. Known for their ability to control beasts and manipulate the environment.
+  * [[Windwalker]] - Uses the power of wind to attack enemies and evade attacks. Known for their high mobility and aerial abilities.
+  * [[Witch of the Coven]] - A master of dark magic. Known for their ability to cast powerful spells and manipulate the forces of darkness.
+  * [[Yuna]] - Uses magic to heal allies and summon powerful creatures. Known for her high healing abilities and ability to call upon different creatures for assistance.
