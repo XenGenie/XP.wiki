@@ -83,11 +83,11 @@
 * [[Thief]] - Steals from enemies. Can use their agility and stealth to steal items or gold from enemies.
 * [[Time Mage]]  - Uses magic to manipulate time. Can speed up or slow down actions, providing strategic advantages.
 * [[Tinker]] - Crafts various gadgets and devices. Can use their inventions to attack enemies or support allies.
-* [[Trainer]]
-* [[Trickster]]
-* [[Warrior]]  - Initial sword user class.
-* [[Berserker]]
-* [[White Mage]]  - Uses magic to heal allies
+* [[Trainer]] - Specializes in training and improving the abilities of other classes. Can provide significant boosts to the performance of allies.
+* [[Trickster]] - Uses tricks and deception to confuse enemies. Can use various tricks to manipulate the battlefield.
+* [[Warrior]]  - Initial sword user class. Known for their high physical strength and durability.
+* [[Berserker]] - Trades control for increased power and speed. Known for their high attack power and reckless behavior.
+* [[White Mage]]  - Uses magic to heal allies. Can restore HP and remove negative status effects.
 * [[White Monk]]
 * [[White Wizard]]
 * [[Wizard]]
