@@ -1,25 +1,25 @@
-This document provides an organized overview of the various job classes in the game. Each class is grouped under a specific category based on their core characteristics and abilities.
+This document provides an organized overview of the various job classes in the game. Each class is grouped under a specific category based on their core characteristics and abilities. Job classes represent the roles and professions a character can take on in the game. Each class has unique abilities and characteristics, and can level up to unlock new skills and advancements.
 * ## Basic Classes
 	* ### Warrior
-		* Basic (Level 5): [[Samurai]], [[Viking]], [[Rune Fencer]]
-		* Intermediate (Level 10): [[Dragoon]] (Warrior + Monk), [[Dark Knight]] (Warrior + Black Mage)
-		* Advanced (Level 15): [[Knight]] (Warrior + Paladin)
-		* Specialist (Level 20): [[Berserker]] (Warrior + Barbarian)
-		* Expert (Level 25): [[Gladiator]] (Warrior + Knight + Monk Level 20 + Mage Level 15)
-		* Master (Level 30): [[Champion]] (Gladiator + Warlock + Archmage Level 30 + Thief Level 25)
-		* Legendary (Level 35): [[Hero]] (Champion + Phantom)
-		* Epic (Level 40): [[Legend]] (Hero + Pugilist)
-		* Ultimate (Level 50): [[Immortal]] (Legend + Seer)
-	* ### Monk
-		 * Basic (Level 5): [[Master Monk]]
-		 * Intermediate (Level 10): [[Dragoon]] (Monk + Warrior)
-		 * Advanced (Level 15): [[Shaolin]] (Monk + Master Monk)
-		 * Specialist (Level 20): [[Brawler]] (Monk + Shaolin)
-		 * Expert (Level 25): [[Pugilist]] (Monk + Brawler)
-		 * Master (Level 30): [[Boxer]] (Pugilist + Phantom Level 30 + Warrior Level 25)
-		 * Legendary (Level 35): [[Grandmaster]] (Boxer + Mage Level 30)
-		 * Epic (Level 40): [[Legend]] (Champion)
-		 * Ultimate (Level 50): [[Immortal]] (Legend)
+	* Basic (Level 5): [[Samurai]], [[Viking]], [[Rune Fencer]]
+	* Intermediate (Level 10): [[Dragoon]] (Warrior + Monk), [[Dark Knight]] (Warrior + Black Mage)
+	* Advanced (Level 15): [[Knight]] (Warrior + Paladin)
+	* Specialist (Level 20): [[Berserker]] (Warrior + Barbarian)
+	* Expert (Level 25): [[Gladiator]] (Warrior + Knight + Monk Level 20 + Mage Level 15)
+	* Master (Level 30): [[Champion]] (Gladiator + Warlock + Archmage Level 30 + Thief Level 25)
+	* Legendary (Level 35): [[Hero]] (Champion + Phantom)
+	* Epic (Level 40): [[Legend]] (Hero + Pugilist)
+	* Ultimate (Level 50): [[Immortal]] (Legend + Seer)
+* ### Monk
+	* Basic (Level 5): [[Master Monk]]
+	* Intermediate (Level 10): [[Dragoon]] (Monk + Warrior)
+	* Advanced (Level 15): [[Shaolin]] (Monk + Master Monk)
+	* Specialist (Level 20): [[Brawler]] (Monk + Shaolin)
+	* Expert (Level 25): [[Pugilist]] (Monk + Brawler)
+	* Master (Level 30): [[Boxer]] (Pugilist + Phantom Level 30 + Warrior Level 25)
+	* Legendary (Level 35): [[Grandmaster]] (Boxer + Mage Level 30)
+	* Epic (Level 40): [[Legend]] (Champion)
+	* Ultimate (Level 50): [[Immortal]] (Legend)
 	* ## Mage
 		* Basic (Level 5): [[White Mage]], [[Black Mage]]
 		* Intermediate (Level 10): [[Red Mage]] (White Mage + Black Mage), [[Blue Mage]] (Mage + Beastmaster), [[Geomancer]] (Mage + Farmer)
