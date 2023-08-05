@@ -23,11 +23,11 @@
 * [[Farmer]] - Specializes in agriculture. Can grow crops and raise animals for resources.
 * [[Festival-Goer]] - Enjoys participating in festivals. Can earn special rewards from festival events.
 * [[Fighter]] - Physical fighter who uses various attacks. Known for their strength and combat skills.
-* [[Gadgeteer]]
-* [[Gambler]] - [[Abilities]] are based on chance
-* [[Geomancer]] - Uses spells related to battlefield
-* [[Gladiator]]
-* [[Gun Mage]]
+* [[Gadgeteer]] - Uses various gadgets to manipulate the game environment or attack enemies.
+* [[Gambler]] - [[Abilities]] are based on chance. Can use luck-based skills to turn the tide of battle.
+* [[Geomancer]] - Uses spells related to battlefield. Can manipulate the terrain to their advantage.
+* [[Gladiator]] - A powerful warrior who excels in close combat. Known for their high attack power and durability.
+* [[Gun Mage]] - Combines magic with gunplay. Can imbue their bullets with different magical effects.
 * [[Gunner]] - Uses rifles or pistols
 * [[Hermetic]]
 * [[Holy Knight]]
