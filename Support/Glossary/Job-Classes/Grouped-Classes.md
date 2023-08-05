@@ -107,15 +107,14 @@ This document provides an organized overview of the various job classes in the g
   * **Pet Handler Classes**
     * *Beastmaster**
     * Unlocks at Level 5: [[Puppetmaster]], [[Animist]], [[Wildkeeper]]
-* **Trade and Commerce Classes**
+  * **Trade and Commerce Classes**
   * **Merchant**
     * Unlocks at Level 5: [[Farmer]], [[Festival-Goer]], [[Fisherman]]
-* **Crafting Classes**
+  * **Crafting Classes**
   * **Alchemist**
     * Unlocks at Level 5: [[Arcanist]], [[Blacksmith]], [[Tailor]], [[Tinker]], [[Chemist]]
     * Unlocks at Level 10 (combined with other classes): [[Engineer]] (Alchemist + Blacksmith), [[Machinist]] (Alchemist + Tinker), [[Gadgeteer]] (Alchemist + Arcanist), [[Miller]] (Alchemist + Farmer)
-
-* **Specialty Classes**
+  * **Specialty Classes**
   - **Stealth and Espionage**
     - Unlocks at Level 5: [[Agent]] (Thief), [[Rogue]] (Thief), [[Sniper]] (Archer)
     - Unlocks at Level 10: [[Sky Pirate]] (Thief + Corsair), [[Assassin]] (Agent + Rogue)
@@ -129,8 +128,7 @@ This document provides an organized overview of the various job classes in the g
     - Unlocks at Level 5: [[Wildkeeper]] (Beastmaster)
   - **Light and Dark Path**
     - Unlocks at Level 5: [[Warrior of Light]] (Monk + White Mage), [[Netherseer]] (Dark Knight + Necromancer), [[Skyseer]] (Warrior of Light + Seer)
-
-* **Quest Unlocked Classes**
+  * **Quest Unlocked Classes**
   * Note: The level requirements and prerequisites for these quests will be provided in the individual quest descriptions.
   * **Paladin**
     - Unlocks after: Completing the "Knight's Honor" quest as a Warrior.
