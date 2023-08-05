@@ -23,6 +23,22 @@
   * [[Samurai]] - A warrior who excels in swordsmanship.
   * [[Sword Saint/Holy Swordsman]] - A master swordsman.
   * [[Parivir]] - A warrior who excels in using various weapons.
+  * [[Dark Knight]] - Sacrifices self to cause damage.
+  * [[Defender]] - Specializes in protecting allies and blocking enemy attacks.
+  * [[Divine Knight]] - Uses holy power to smite enemies and protect allies.
+  * [[Dragon Knight/Dragoon]] - Specializes in jump attacks and dragon slaying.
+  * [[Dragoon]] - Uses spears and jump attacks.
+  * [[Fell Knight/Dark Knight]] - Uses dark powers to smite enemies.
+  * [[Holy Knight]] - Uses holy power to smite enemies and protect allies.
+  * [[Knight]] - Physical class that relies exclusively on high defense and attack.
+  * [[Magic Knight]] - Combines black magic and physical attacks.
+  * [[Netherseer/Hell Knight]] - Uses dark powers to smite enemies.
+  * [[Paladin]] - Combines physical strength with white magic and can cover allies.
+  * [[Ravager]] - A powerful warrior who excels in causing destruction.
+  * [[Rune Knight]] - Uses ancient runes to cast spells.
+  * [[Templar]] - A holy warrior.
+  * [[Warrior/Champion]] - A champion among warriors.
+  * [[Warrior of Light]] - Uses the power of light to smite enemies and protect allies.
 
 * **Berserker Classes**
   * [[Berserker]] - Acts uncontrollably.
