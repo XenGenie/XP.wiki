@@ -11,6 +11,11 @@ This document provides an organized overview of the various job classes in the g
     * Legendary (Level 35): [[Hero]] (Champion + Phantom)
     * Epic (Level 40): [[Legend]] (Hero + Pugilist)
     * Ultimate (Level 50): [[Immortal]] (Legend + Seer)
+    * Godlike (Level 60): [[Titan]] (Immortal + Legend Level 50 + Hero Level 45)
+    * Mythical (Level 70): [[Olympian]] (Titan + Immortal Level 60 + Legend Level 55)
+    * Celestial (Level 80): [[Asgardian]] (Olympian + Titan Level 70 + Immortal Level 65)
+    * Divine (Level 90): [[Primordial]] (Asgardian + Olympian Level 80 + Titan Level 75)
+    * Eternal (Level 100): [[Eternal Warrior]] (Primordial + Asgardian Level 90 + Olympian Level 85)
 
   * **Monk** 
     * Basic (Level 5): [[Master Monk]]
