@@ -62,6 +62,13 @@ This document provides an organized overview of the various job classes in the g
     * Legendary (Level 35): [[Saint]] (Pope + Hero)
     * Epic (Level 40): [[Angel]] (Saint + Legend)
     * Ultimate (Level 50): [[Seraph]] (Angel + Immortal)
+    * Advanced (Level 15): [[Bishop]] (Cleric + Bard)
+    * Specialist (Level 20): [[Archbishop]] (Bishop + Seer)
+    * Expert (Level 25): [[Cardinal]] (Archbishop + Red Mage Level 20)
+    * Master (Level 30): [[Pope]] (Cardinal + Paladin Level 30)
+    * Legendary (Level 35): [[Saint]] (Pope + Hero)
+    * Epic (Level 40): [[Angel]] (Saint + Legend)
+    * Ultimate (Level 50): [[Seraph]] (Angel + Immortal)
 
   * **Black Mage**
     * Basic (Level 5): [[Warlock]], [[Sorcerer]], [[Necromancer]]
@@ -73,10 +80,24 @@ This document provides an organized overview of the various job classes in the g
     * Legendary (Level 35): [[Warlock King]] (Sorcerer Supreme + Hero)
     * Epic (Level 40): [[Demon]] (Warlock King + Legend)
     * Ultimate (Level 50): [[Archdemon]] (Demon + Immortal)
+    * Advanced (Level 15): [[Wizard]] (Black Mage + Sorcerer)
+    * Specialist (Level 20): [[Archmage]] (Wizard + Warlock)
+    * Expert (Level 25): [[Magus]] (Archmage + Red Mage Level 20)
+    * Master (Level 30): [[Sorcerer Supreme]] (Magus + Champion Level 30)
+    * Legendary (Level 35): [[Warlock King]] (Sorcerer Supreme + Hero)
+    * Epic (Level 40): [[Demon]] (Warlock King + Legend)
+    * Ultimate (Level 50): [[Archdemon]] (Demon + Immortal)
 
   * **Thief**
     * Basic (Level 5): [[Agent]], [[Rogue]], [[Corsair]]
     * Intermediate (Level 10): [[Sky Pirate]] (Thief + Corsair), [[Assassin]] (Thief + Agent)
+    * Advanced (Level 15): [[Shadow]] (Thief + Assassin)
+    * Specialist (Level 20): [[Ninja]] (Shadow + Sky Pirate)
+    * Expert (Level 25): [[Phantom]] (Ninja + Shadow Level 20)
+    * Master (Level 30): [[Ghost]] (Phantom + Champion Level 30)
+    * Legendary (Level 35): [[Wraith]] (Ghost + Hero)
+    * Epic (Level 40): [[Specter]] (Wraith + Legend)
+    * Ultimate (Level 50): [[Poltergeist]] (Specter + Immortal)
     * Advanced (Level 15): [[Shadow]] (Thief + Assassin)
     * Specialist (Level 20): [[Ninja]] (Shadow + Sky Pirate)
     * Expert (Level 25): [[Phantom]] (Ninja + Shadow Level 20)
