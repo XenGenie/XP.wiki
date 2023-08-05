@@ -13,11 +13,11 @@
 * [[Chemist]] - Uses items more effectively. Can concoct potions and remedies from various ingredients.
 * [[Dancer]] - Dances to cause effects. Can use dance moves to buff allies or debuff enemies.
 * [[Dark Knight]] - Sacrifices self to cause damage. Can use their own HP to unleash powerful attacks.
-* [[Defender]]
-* [[Devout]]
-* [[Divine Knight]]
-* [[Dragon Knight/Dragoon]]
-* [[Dragoon]] - Uses spears and jump attacks
+* [[Defender]] - Specializes in protecting allies and blocking enemy attacks.
+* [[Devout]] - A more advanced form of the White Mage. Can cast more powerful healing spells.
+* [[Divine Knight]] - Uses holy power to smite enemies and protect allies.
+* [[Dragon Knight/Dragoon]] - Specializes in jump attacks and dragon slaying.
+* [[Dragoon]] - Uses spears and jump attacks. Known for their high mobility and aerial attacks.
 * [[Elementalist]]
 * [[Engineer]]
 * [[Farmer]]
