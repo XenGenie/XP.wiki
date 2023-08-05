@@ -73,6 +73,14 @@ This document provides an organized overview of the various job classes in the g
 		- Legendary (Level 35): [[Wraith]] (Ghost + Hero)
 		- Epic (Level 40): [[Specter]] (Wraith + Legend)
 		- Ultimate (Level 50): [[Poltergeist]] (Specter + Immortal)
+		- Intermediate (Level 10): [[Saboteur]] (Agent + Rogue), [[Scout]] (Agent + Sniper)
+		- Advanced (Level 15): [[Operative]] (Saboteur + Scout)
+		- Specialist (Level 20): [[Commando]] (Operative + Infiltrator)
+		- Expert (Level 25): [[Special Agent]] (Commando + Shadow Level 20)
+		- Master (Level 30): [[Elite Agent]] (Special Agent + Champion Level 30)
+		- Legendary (Level 35): [[Master Spy]] (Elite Agent + Hero)
+		- Epic (Level 40): [[Shadow Master]] (Master Spy + Legend)
+		- Ultimate (Level 50): [[Ghost Operative]] (Shadow Master + Immortal)
 		* Unlocks at Level 10 (combined with other classes): [[Rune Fencer]] (Warrior + Viking)
 	*  **Ranged Classes**
 	* **Archer**
