@@ -98,7 +98,6 @@
   * [[Psychicer]]
   * [[Ballista]]
   * [[Canonneer]]
-  * [[Rikku]]
   * [[Rogue]]
   * [[Rune Knight]]
   * [[Shaman]]
@@ -115,7 +114,6 @@
   * [[Wildkeeper]]
   * [[Windwalker]]
   * [[Witch of the Coven]]
-  * [[Yuna]]
 
 * **Gun Users**
   * [[Gun Mage]]
