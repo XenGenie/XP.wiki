@@ -1,0 +1,1 @@
+The My Growth section in our application provides a comprehensive overview of the player's progress in the game. Here, players can view their character's level, experience points, ability points, gold points, and other important stats. They can also track their progress in various tasks and achievements, and see how much they have grown since they started playing the game.
