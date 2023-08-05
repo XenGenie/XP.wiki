@@ -1,6 +1,7 @@
 This document provides an organized overview of the various job classes in the game. Each class is grouped under a specific category based on their core characteristics and abilities. Job classes represent the roles and professions a character can take on in the game. Each class has unique abilities and characteristics, and can level up to unlock new skills and advancements.
 * ## Basic Classes
 	* ### Warrior
+		* Description: Warriors are strong and brave fighters who excel in close combat. They can wield a variety of weapons and are known for their high physical power and defense.
 		* Basic (Level 5): [[Samurai]], [[Viking]], [[Rune Fencer]]
 		* Intermediate (Level 10): [[Dragoon]] (Warrior + Monk), [[Dark Knight]] (Warrior + Black Mage)
 		* Advanced (Level 15): [[Knight]] (Warrior + Paladin)
