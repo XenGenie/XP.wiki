@@ -68,11 +68,11 @@
 * [[Samurai]] - A warrior who excels in swordsmanship. Can use their skills to deal heavy damage to enemies.
 * [[Scholar]] - A character that specializes in studying and understanding the world. Can use their knowledge to analyze enemies and provide strategic advice.
 * [[Seer]] - Uses psychic abilities to predict the future. Can use their predictions to guide their actions and strategies.
-* [[Pirate]]
-* [[Skyseer/Heaven Knight]]
-* [[Sniper]]
-* [[Soldier]] - Sword user who reduces enemy stats.
-* [[Solider]]
+* [[Pirate]] - Excels at sea-based activities. Can use their skills to navigate, fight, or find treasures.
+* [[Skyseer/Heaven Knight]] - Uses divine powers to predict the future. Can use their predictions to guide their actions and strategies.
+* [[Sniper]] - Specializes in long-range attacks. Known for their accuracy and precision.
+* [[Soldier]] - A physical fighter who uses various attacks. Known for their strength and combat skills.
+* [[Solider]] - A physical class that relies exclusively on high defense and attack. Known for their ability to withstand heavy attacks and protect allies.
 * [[Sorceror]]
 * [[Spellblade]]
 * [[Squire]]
