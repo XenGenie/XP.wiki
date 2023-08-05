@@ -1,6 +1,6 @@
 This document provides an organized overview of the various job classes in the game. Each class is grouped under a specific category based on their core characteristics and abilities.
 
-* **Basic Classes**
+* ### Basic Classes
   * **Warrior** 
     * Basic (Level 5): [[Samurai]], [[Viking]], [[Rune Fencer]]
     * Intermediate (Level 10): [[Dragoon]] (Warrior + Monk), [[Dark Knight]] (Warrior + Black Mage)
