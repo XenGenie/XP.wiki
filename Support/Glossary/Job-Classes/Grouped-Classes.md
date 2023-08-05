@@ -3,9 +3,6 @@
   * [[Squire]] - A novice warrior.
   * [[Freelancer]] - A jack of all trades.
   * [[Onion Knight]] - A versatile class.
-  * [[Squire]] - A novice warrior.
-  * [[Freelancer]] - A jack of all trades.
-  * [[Onion Knight]] - A versatile class.
 
 * **Advanced Warrior Classes**
   * [[Fighter]] - Physical fighter who uses various attacks.
