@@ -93,11 +93,11 @@
 * [[Wizard]] - A master of magic. Can cast powerful spells and has a deep understanding of magical theory.
 * [[Ballista]] - Operates siege weapons. Can use large-scale weapons like ballistas to deal heavy damage to enemies.
 * [[Canonneer]] - Specializes in using cannons. Can use their cannons to deal heavy damage from a distance.
-* [[Canonneer]]
-* [[Corsair]]
-* [[Dragonkin/Dragoner]]
-* [[Dragoon/Lancer]]
-* [[Evoker]]
+* [[Canonneer]] - Specializes in using cannons. Can use their cannons to deal heavy damage from a distance.
+* [[Corsair]] - Excels at sea-based activities. Can use their skills to navigate, fight, or find treasures.
+* [[Dragonkin/Dragoner]] - Specializes in dragon slaying. Can use their skills to deal heavy damage to dragons.
+* [[Dragoon/Lancer]] - Uses spears and jump attacks. Known for their high mobility and aerial attacks.
+* [[Evoker]] - Summons powerful creatures to fight. Can call upon different creatures for different effects.
 * [[Fell Knight/Dark Knight]]
 * [[Fencer]]
 * [[Fisherman]]
