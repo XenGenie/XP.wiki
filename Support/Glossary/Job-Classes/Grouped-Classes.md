@@ -45,14 +45,6 @@ This document provides an organized overview of the various job classes in the g
 	
 	* **White Mage**
 		* Basic (Level 5): [[Bard]], [[Dancer]], [[Priest]], [[Seer]]
-		* Intermediate (Level 10): [[Cleric]] (White Mage + Priest), [[Oracle]] (White Mage + Seer)
-		* Advanced (Level 15): [[Bishop]] (Cleric + Bard)
-		* Specialist (Level 20): [[Archbishop]] (Bishop + Oracle)
-		* Expert (Level 25): [[Cardinal]] (Archbishop + Red Mage Level 20)
-		* Master (Level 30): [[Pope]] (Cardinal + Paladin Level 30)
-		* Legendary (Level 35): [[Saint]] (Pope + Hero)
-		* Epic (Level 40): [[Angel]] (Saint + Legend)
-		* Ultimate (Level 50): [[Seraph]] (Angel + Immortal)
 		* Intermediate (Level 10): [[Red Mage]] (White Mage + Black Mage), [[Cleric]] (White Mage + Priest)
 		* Advanced (Level 15): [[Bishop]] (Cleric + Bard)
 		* Specialist (Level 20): [[Archbishop]] (Bishop + Seer)
