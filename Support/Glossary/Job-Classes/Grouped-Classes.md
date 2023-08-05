@@ -95,8 +95,15 @@ This document provides an organized overview of the various job classes in the g
 
 * **Ranged Classes**
   * **Archer**
-    * Unlocks at Level 5: [[Ranger]], [[Gunner]], [[Flintlock]], [[Fusilier]], [[Sniper]]
-    * Unlocks at Level 10 (combined with other classes): [[Ballista]] (Archer + Engineer), [[Canonneer]] (Archer + Gunner), [[Gun Mage]] (Archer + Black Mage)
+    * Basic (Level 5): [[Ranger]], [[Gunner]], [[Flintlock]], [[Fusilier]], [[Sniper]]
+    * Intermediate (Level 10): [[Ballista]] (Archer + Engineer), [[Canonneer]] (Archer + Gunner), [[Gun Mage]] (Archer + Black Mage)
+    * Advanced (Level 15): [[Marksman]] (Archer + Sniper)
+    * Specialist (Level 20): [[Sharpshooter]] (Marksman + Ballista)
+    * Expert (Level 25): [[Deadeye]] (Sharpshooter + Canonneer Level 20)
+    * Master (Level 30): [[Hawkeye]] (Deadeye + Champion Level 30)
+    * Legendary (Level 35): [[Eagle Eye]] (Hawkeye + Hero)
+    * Epic (Level 40): [[Falcon Eye]] (Eagle Eye + Legend)
+    * Ultimate (Level 50): [[Phoenix Eye]] (Falcon Eye + Immortal)
 
 * **Pet Handler Classes**
   * **Beastmaster**
