@@ -3,11 +3,11 @@ This document provides an organized overview of the various job classes in the g
 	* ### Warrior
 		* Description: Warriors are strong and brave fighters who excel in close combat. They can wield a variety of weapons and are known for their high physical power and defense.
 		* Basic (Level 5): [[Samurai]], [[Viking]], [[Rune Fencer]]
-		* Intermediate (Level 10): [[Dragoon]] (Warrior + Monk), [[Dark Knight]] (Warrior + Black Mage)
-		* Advanced (Level 15): [[Knight]] (Warrior + Paladin)
-		* Specialist (Level 20): [[Berserker]] (Warrior + Barbarian)
-		* Expert (Level 25): [[Gladiator]] (Warrior + Knight + Monk Level 20 + Mage Level 15)
-		* Master (Level 30): [[Champion]] (Gladiator + Warlock + Archmage Level 30 + Thief Level 25)
+		* Intermediate (Level 10): [[Dragoon]] (Samurai + Master Monk), [[Dark Knight]] (Viking + Black Mage)
+		* Advanced (Level 15): [[Knight]] (Rune Fencer + Paladin)
+		* Specialist (Level 20): [[Berserker]] (Samurai + Barbarian)
+		* Expert (Level 25): [[Gladiator]] (Knight + Samurai + Master Monk Level 20 + White Mage Level 15)
+		* Master (Level 30): [[Champion]] (Gladiator + Warlock + Archmage Level 30 + Agent Level 25)
 		* Legendary (Level 35): [[Hero]] (Champion + Phantom)
 		* Epic (Level 40): [[Legend]] (Hero + Pugilist)
 		* Ultimate (Level 50): [[Immortal]] (Legend + Seer)
