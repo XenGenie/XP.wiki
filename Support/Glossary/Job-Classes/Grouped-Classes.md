@@ -5,32 +5,51 @@
   * [[Scout]]
   * [[Apprentice]]
 
-* **Advanced Warrior Classes**
-  * [[Fighter]]
-  * [[Gladiator]]
-  * [[Master]]
-  * [[Knight]]
-  * [[Soldier]]
-  * [[Master Monk]]
-  * [[Samurai]]
-  * [[Sword Saint/Holy Swordsman]]
-  * [[Parivir]]
+* **Intermediate Class Group**
+  * [[White Mage]]
+  * [[Green Mage]]
+  * [[Warrior]]
+  * [[Thief]]
+  * [[Ranger]]
 
-* **Specialized Warrior Classes**
+* **Advanced Class Group**
+  * [[Scholar]]
+  * [[Knight]]
+  * [[Alchemist]]
+  * [[Adventurer]]
+
+* **Specialist Class Group**
+  * [[Black Mage]]
+  * [[Monk]]
+  * [[Geomancer]]
+  * [[Beastmaster]]
+
+* **Expert Class Group**
+  * [[Time Mage]]
+  * [[Berserker]]
+  * [[Bard]]
+  * [[Dragoon]]
+
+* **Master Class Group**
+  * [[Blue Mage]]
+  * [[Samurai]]
+  * [[Necromancer]]
+  * [[Ninja]]
+
+* **Legendary Class Group**
+  * [[Sorcerer]]
   * [[Dark Knight]]
-  * [[Defender]]
-  * [[Divine Knight]]
-  * [[Dragon Knight/Dragoon]]
-  * [[Fell Knight/Dark Knight]]
-  * [[Holy Knight]]
-  * [[Magic Knight]]
-  * [[Netherseer/Hell Knight]]
-  * [[Paladin]]
-  * [[Ravager]]
-  * [[Rune Knight]]
-  * [[Templar]]
-  * [[Warrior/Champion]]
-  * [[Warrior of Light]]
+  * [[Oracle]]
+  * [[Viking]]
+
+* **Epic Class Group**
+  * [[Red Mage]]
+  * [[Mystic Knight]]
+  * [[Sky Pirate]]
+  * [[Freelancer]]
+
+* **Ultimate Class**
+  * [[Paragon]]
 
 * **Berserker Classes**
   * [[Berserker]]
