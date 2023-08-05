@@ -1,3 +1,4 @@
+```mermaid
 graph TB
     A[Basic Class Group]
     B[Intermediate Class Group]
@@ -70,3 +71,5 @@ graph TB
         Templar[Templar]
         WarriorOfLight[Warrior of Light]
     end
+
+```
