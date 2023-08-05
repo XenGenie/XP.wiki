@@ -7,10 +7,10 @@ This document provides an organized overview of the various job classes in the g
     * Advanced (Level 15): [[Knight]] (Warrior + Paladin)
     * Specialist (Level 20): [[Berserker]] (Warrior + Barbarian)
     * Expert (Level 25): [[Gladiator]] (Warrior + Knight + Monk Level 20)
-    * Master (Level 30): [[Champion]] (Warrior + Gladiator + Mage Level 25)
-    * Legendary (Level 35): [[Hero]] (Warrior + Champion + Thief Level 30)
-    * Epic (Level 40): [[Legend]] (Warrior + Hero + Monk Level 35)
-    * Ultimate (Level 50): [[Immortal]] (Warrior + Legend + Mage Level 40)
+    * Master (Level 30): [[Champion]] (Warrior + Gladiator + Warlock)
+    * Legendary (Level 35): [[Hero]] (Warrior + Champion + Phantom)
+    * Epic (Level 40): [[Legend]] (Warrior + Hero + Pugilist)
+    * Ultimate (Level 50): [[Immortal]] (Warrior + Legend + Seer)
 
   * **Monk** 
     * Basic (Level 5): [[Master Monk]]
