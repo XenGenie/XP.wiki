@@ -1,105 +1,69 @@
 This document provides a categorized overview of the various job classes in the game, grouping each class under a specific category based on their core characteristics and abilities.
 
 * **Basic Classes**
-  * [[Warrior]]
-  * [[Monk]]
-  * [[White Mage]]
-  * [[Black Mage]]
-  * [[Red Mage]]
-  * [[Thief]]
-  
-* **Physical DPS Classes**
-  * [[Warrior]]
-  * [[Monk]]
-  * [[Thief]]
-  * [[Samurai]]
-  * [[Ninja]]
-  * [[Dragoon]]
-  * [[Viking]]
-  * [[Rune Fencer]]
-  
-* **Magic DPS Classes**
-  * [[Black Mage]]
-  * [[Red Mage]]
-  * [[Blue Mage]]
-  * [[Geomancer]]
-  
-* **Support and Healing Classes**
-  * [[White Mage]]
-  * [[Bard]]
-  * [[Dancer]]
-  * [[Scholar]]
-  
+  * **Warrior** 
+    * Unlocks at Level 5: [[Samurai]], [[Viking]], [[Rune Fencer]]
+    * Unlocks at Level 10 (combined with other classes): [[Dragoon]] (Warrior + Monk), [[Dark Knight]] (Warrior + Black Mage)
+
+  * **Monk** 
+    * Unlocks at Level 5: [[Master Monk]]
+    * Unlocks at Level 10 (combined with other classes): [[Dragoon]] (Monk + Warrior)
+
+  * **Mage**
+    * Unlocks at Level 5: [[White Mage]], [[Black Mage]]
+    * Unlocks at Level 10 (combined with other classes): [[Red Mage]] (White Mage + Black Mage), [[Blue Mage]] (Mage + Beastmaster), [[Geomancer]] (Mage + Farmer)
+
+  * **Thief** 
+    * Unlocks at Level 5: [[Agent]], [[Rogue]], [[Corsair]]
+    * Unlocks at Level 10 (combined with other classes): [[Sky Pirate]] (Thief + Corsair)
+
+* **Support Classes**
+  * **White Mage**
+    * Unlocks at Level 5: [[Bard]], [[Dancer]], [[Priest]], [[Seer]]
+    * Unlocks at Level 10 (combined with other classes): [[Red Mage]] (White Mage + Black Mage)
+
+  * **Black Mage**
+    * Unlocks at Level 5: [[Warlock]], [[Sorcerer]], [[Necromancer]]
+    * Unlocks at Level 10 (combined with other classes): [[Red Mage]] (Black Mage + White Mage), [[Dark Knight]] (Black Mage + Warrior)
+
+  * **Thief**
+    * Unlocks at Level 5: [[Agent]], [[Rogue]], [[Corsair]]
+    * Unlocks at Level 10 (combined with other classes): [[Sky Pirate]] (Thief + Corsair)
+
 * **Tank Classes**
-  * [[Paladin]]
-  * [[Dark Knight]]
-  
+  * **Warrior**
+    * Unlocks at Level 5: [[Dark Knight]], [[Paladin]]
+    * Unlocks at Level 10 (combined with other classes): [[Rune Fencer]] (Warrior + Viking)
+
 * **Ranged Classes**
-  * [[Archer]]
-  * [[Ranger]]
-  * [[Gunner]]
-  * [[Flintlock]]
-  * [[Fusilier]]
-  * [[Sniper]]
-  * [[Ballista]]
-  * [[Canonneer]]
-  * [[Gun Mage]]
+  * **Archer**
+    * Unlocks at Level 5: [[Ranger]], [[Gunner]], [[Flintlock]], [[Fusilier]], [[Sniper]]
+    * Unlocks at Level 10 (combined with other classes): [[Ballista]] (Archer + Engineer), [[Canonneer]] (Archer + Gunner), [[Gun Mage]] (Archer + Black Mage)
 
 * **Pet Handler Classes**
-  * [[Beastmaster]]
-  * [[Puppetmaster]]
-  * [[Animist]]
-  * [[Wildkeeper]]
-  
+  * **Beastmaster**
+    * Unlocks at Level 5: [[Puppetmaster]], [[Animist]], [[Wildkeeper]]
+
 * **Trade and Commerce Classes**
-  * [[Merchant]]
-  * [[Farmer]]
-  * [[Festival-Goer]]
-  * [[Fisherman]]
+  * **Merchant**
+    * Unlocks at Level 5: [[Farmer]], [[Festival-Goer]], [[Fisherman]]
 
 * **Crafting Classes**
-  * [[Alchemist]]
-  * [[Arcanist]]
-  * [[Blacksmith]]
-  * [[Tailor]]
-  * [[Tinker]]
-  * [[Chemist]]
-  * [[Engineer]]
-  * [[Machinist]]
-  * [[Gadgeteer]]
-  * [[Miller]]
+  * **Alchemist**
+    * Unlocks at Level 5: [[Arcanist]], [[Blacksmith]], [[Tailor]], [[Tinker]], [[Chemist]]
+    * Unlocks at Level 10 (combined with other classes): [[Engineer]] (Alchemist + Blacksmith), [[Machinist]] (Alchemist + Tinker), [[Gadgeteer]] (Alchemist + Arcanist), [[Miller]] (Alchemist + Farmer)
 
 * **Specialty Classes**
   - **Stealth and Espionage**
-    - [[Agent]]
-    - [[Rogue]]
-    - [[Sniper/Assassin]]
-    - [[Corsair]]
-    - [[Sky Pirate]]
+    - Unlocks at Level 5: [[Agent]] (Thief), [[Rogue]] (Thief), [[Sniper]] (Archer)
+    - Unlocks at Level 10: [[Sky Pirate]] (Thief + Corsair), [[Assassin]] (Agent + Rogue)
   - **Spiritual and Mystical**
-    - [[Priest]]
-    - [[Bishop]]
-    - [[Shaman]]
-    - [[Seer]]
-    - [[Warlock]]
-    - [[Sorcerer]]
-    - [[Necromancer]]
+    - Unlocks at Level 5: [[Priest]] (White Mage), [[Bishop]] (Priest + Scholar), [[Shaman]] (Priest + Wildkeeper), [[Seer]] (White Mage), [[Warlock]] (Black Mage), [[Sorcerer]] (Black Mage), [[Necromancer]] (Black Mage)
   - **Physical Combat Specialists**
-    - [[Viking]]
-    - [[Warrior/Champion]]
-    - [[Master Monk]]
-    - [[Rune Knight]]
-    - [[Spell Fencer]]
-    - [[Warmage]]
+    - Unlocks at Level 5: [[Viking]] (Warrior), [[Champion]] (Monk), [[Master Monk]] (Monk), [[Rune Knight]] (Samurai), [[Spell Fencer]] (Warrior + Mage), [[Warmage]] (Warrior + Mage)
   - **Support and Utility**
-    - [[Specialist]]
-    - [[Mime]]
-    - [[Windwalker]]
+    - Unlocks at Level 5: [[Specialist]] (Bard + Dancer), [[Mime]], [[Windwalker]] (Monk + Dancer)
   - **Beast and Environment Interaction**
-    - [[Wildkeeper]]
+    - Unlocks at Level 5: [[Wildkeeper]] (Beastmaster)
   - **Light and Dark Path**
-    - [[Warrior of Light]]
-
-This structure groups classes based on their primary role in combat (Physical DPS, Magic DPS, Support/Healing, Tank, Ranged, and Pet Handler Classes), non-combat roles (Trade and Commerce, Crafting), and unique roles that do not fit into these categories (Specialty Classes). 
-
-Keep in mind that this is a general structure, and individual games might have slight variations based on their unique mechanics and gameplay.
+    - Unlocks at Level 5: [[Warrior of Light]] (Monk + White Mage), [[Netherseer]] (Dark Knight + Necromancer), [[Skyseer]] (Warrior of Light + Seer)
