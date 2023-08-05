@@ -19,7 +19,7 @@ This document provides an organized overview of the various job classes in the g
     * Specialist (Level 20): [[Brawler]] (Monk + Shaolin)
     * Expert (Level 25): [[Pugilist]] (Monk + Brawler)
     * Master (Level 30): [[Boxer]] (Pugilist + Phantom Level 30)
-    * Legendary (Level 35): [[Champion]] (Boxer)
+    * Legendary (Level 35): [[Grandmaster]] (Boxer)
     * Epic (Level 40): [[Legend]] (Champion)
     * Ultimate (Level 50): [[Immortal]] (Legend)
 
@@ -32,7 +32,7 @@ This document provides an organized overview of the various job classes in the g
     * Master (Level 30): [[Archmage]] (Warlock + Champion Level 30)
     * Legendary (Level 35): [[Sage]] (Archmage)
     * Epic (Level 40): [[Prophet]] (Sage)
-    * Ultimate (Level 50): [[Seer]] (Prophet)
+    * Ultimate (Level 50): [[Oracle]] (Prophet)
 
   * **Thief** 
     * Basic (Level 5): [[Agent]], [[Rogue]], [[Corsair]]
@@ -41,11 +41,12 @@ This document provides an organized overview of the various job classes in the g
     * Specialist (Level 20): [[Ninja]] (Thief + Assassin)
     * Expert (Level 25): [[Shadow]] (Thief + Ninja)
     * Master (Level 30): [[Phantom]] (Shadow + Boxer Level 30)
-    * Legendary (Level 35): [[Ghost]] (Phantom)
-    * Epic (Level 40): [[Wraith]] (Ghost)
-    * Ultimate (Level 50): [[Specter]] (Wraith)
+    * Legendary (Level 35): [[Infiltrator]] (Phantom)
+    * Epic (Level 40): [[Saboteur]] (Infiltrator)
+    * Ultimate (Level 50): [[Master Thief]] (Saboteur)
 
 * **Support Classes**
+  * Note: Additional classes or advancements beyond Level 10 will be added in future updates.
   * **White Mage**
     * Unlocks at Level 5: [[Bard]], [[Dancer]], [[Priest]], [[Seer]]
     * Unlocks at Level 10 (combined with other classes): [[Red Mage]] (White Mage + Black Mage)
@@ -97,6 +98,7 @@ This document provides an organized overview of the various job classes in the g
     - Unlocks at Level 5: [[Warrior of Light]] (Monk + White Mage), [[Netherseer]] (Dark Knight + Necromancer), [[Skyseer]] (Warrior of Light + Seer)
 
 * **Quest Unlocked Classes**
+  * Note: The level requirements and prerequisites for these quests will be provided in the individual quest descriptions.
   * **Paladin**
     - Unlocks after: Completing the "Knight's Honor" quest as a Warrior.
 
