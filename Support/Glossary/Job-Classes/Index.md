@@ -43,11 +43,11 @@
 * [[Mascot]] - Inspires and motivates allies. Can boost the morale of the team and provide passive buffs.
 * [[Master]] - A veteran warrior. Has mastered various combat techniques and can deal heavy damage to enemies.
 * [[Master Monk]] - A master of martial arts. Can use powerful physical attacks and has a high level of agility and strength.
-* [[Mediator/Trainer]]
-* [[Merchant]]
-* [[Miller]]
-* [[Mime]] - Copies the last action by an ally
-* [[Monk]] - Fights with bare hands and chakra
+* [[Mediator/Trainer]] - Facilitates communication and training. Can improve the abilities of other classes.
+* [[Merchant]] - Specializes in trade and commerce. Can buy and sell items at better prices.
+* [[Miller]] - Specializes in grain processing. Can produce flour and other grain products.
+* [[Mime]] - Copies the last action by an ally. Can mimic the abilities of other classes.
+* [[Monk]] - Fights with bare hands and chakra. Known for their high physical strength and healing abilities.
 * [[Monk/Champion]]
 * [[Morpher]]
 * [[Mystic/Oracle]]
