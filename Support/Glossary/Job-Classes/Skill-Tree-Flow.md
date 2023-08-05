@@ -44,3 +44,29 @@ graph TB
     Thief -- "Rookie + Squire" --> Squire
     Ranger -- "Scout + Rookie" --> Scout
     Ranger -- "Scout + Rookie" --> Rookie
+
+    subgraph Warrior Class Tree
+        Fighter[Fighter]
+        Gladiator[Gladiator]
+        Master[Master]
+        Knight[Knight]
+        Soldier[Soldier]
+        Samurai[Samurai]
+        Parivir[Parivir]
+        MasterMonk[Master Monk]
+        SwordSaint[Holy Swordsman]
+        WarriorChampion[Warrior/Champion]
+        DarkKnight[Dark Knight]
+        Defender[Defender]
+        DivineKnight[Divine Knight]
+        DragonKnight[Dragon Knight]
+        FellKnight[Dark Knight]
+        HolyKnight[Holy Knight]
+        MagicKnight[Magic Knight]
+        Netherseer[Hell Knight]
+        Paladin[Paladin]
+        Ravager[Ravager]
+        RuneKnight[Rune Knight]
+        Templar[Templar]
+        WarriorOfLight[Warrior of Light]
+    end
