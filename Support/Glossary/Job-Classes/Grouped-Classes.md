@@ -23,7 +23,6 @@
 * [[Berserker]] - Acts uncontrollably. Trades control for increased power and speed.
 * [[Viking]] - A powerful warrior who excels in close combat. Known for their high attack power and durability.
 * [[Ranger]] - Specializes in tracking and hunting. Can use their skills to navigate, scout, or hunt.
-* [[Knight]] - Physical class that relies exclusively on high defense and attack. Known for their ability to withstand heavy attacks and protect allies.
 * [[Soldier]] - A physical fighter who uses various attacks. Known for their strength and combat skills.
 * [[Gladiator]] - A powerful warrior who excels in close combat. Known for their high attack power and durability.
 * [[Defender]] - Specializes in protecting allies and blocking enemy attacks.
@@ -36,9 +35,7 @@
 * [[Full Throttle]] - Uses high-speed attacks to overwhelm enemies. Known for their high attack speed and mobility.
 * [[Seeq/War-chief]] - A powerful warrior who leads others into battle. Known for their high attack power and leadership abilities.
 * [[Parivir]] - A warrior who excels in using various weapons. Known for their versatility and high attack power.
-* [[Pirate]] - Excels at sea-based activities. Can use their skills to navigate, fight, or find treasures.
 * [[Ballista]] - Operates siege weapons. Can use large-scale weapons like ballistas to deal heavy damage to enemies.
-* [[Canonneer]] - Specializes in using cannons. Can use their cannons to deal heavy damage from a distance.
 * [[Canonneer]] - Specializes in using cannons. Can use their cannons to deal heavy damage from a distance.
 * [[Dragonkin/Dragoner]] - Specializes in dragon slaying. Can use their skills to deal heavy damage to dragons.
 * [[Dragoon/Lancer]] - Uses spears and jump attacks. Known for their high mobility and aerial attacks.
@@ -137,3 +134,40 @@
 * [[Songstress]] - Uses the power of song to inspire allies and demoralize enemies. Known for their ability to provide various buffs and debuffs.
 * [[Viking]] - A powerful warrior who excels in close combat. Known for their high attack power and durability.
 * [[Warmage]] - Combines magic with physical attacks. Known for their versatility and ability to adapt to different situations.
+* [[Bard]] - Uses music to inspire allies and demoralize enemies. Known for their ability to provide various buffs and debuffs.
+* [[Beastmaster]] - Specializes in taming and controlling beasts. Can use their beasts for resources or assistance in tasks.
+* [[Bishop]] - Uses holy magic to heal allies and smite enemies. Known for their high healing abilities and ability to protect allies.
+* [[Black Mage]] - Uses magic to harm enemies. Specializes in offensive magic spells.
+* [[Black Wizard]] - An advanced form of the Black Mage. Can cast more powerful offensive spells and has a deeper understanding of black magic.
+* [[Blue Mage]] - Learns enemy skills. Can mimic abilities of monsters they've encountered.
+* [[Cannoneer]] - Specializes in using cannons. Can use their cannons to deal heavy damage from a distance.
+* [[Chemist]] - Specializes in using potions and chemicals. Can create and use various types of potions for different effects.
+* [[Dancer]] - Uses dance to inspire allies and demoralize enemies. Known for their ability to provide various buffs and debuffs.
+* [[Dark Knight]] - Uses dark powers to smite enemies. Known for their high attack power and ability to withstand heavy attacks.
+* [[Dragoon]] - Uses spears and jump attacks. Known for their high mobility and aerial attacks.
+* [[Engineer]] - Specializes in using machines and gadgets. Can use their inventions to attack enemies or support allies.
+* [[Geomancer]] - Uses spells related to battlefield. Can manipulate the terrain to their advantage.
+* [[Gunner]] - Uses rifles or pistols. Known for their long-range attacks and high accuracy.
+* [[Holy Knight]] - A holy warrior. Known for their high defense and ability to smite enemies with holy power.
+* [[Illusionist]] - Uses illusions to confuse enemies. Can create illusions to distract enemies or hide allies.
+* [[Knight]] - Physical class that relies exclusively on high defense and attack. Known for their ability to withstand heavy attacks and protect allies.
+* [[Machinist]] - Uses various machines and gadgets to attack enemies or support allies. Known for their technical knowledge and versatility.
+* [[Mime]] - Copies the last action by an ally. Can mimic the abilities of other classes.
+* [[Monk]] - Fights with bare hands and chakra. Known for their high physical strength and healing abilities.
+* [[Mystic Knight]] - Combines magic with swordplay. Can imbue their sword with different magical effects.
+* [[Ninja]] - Throws items to cause damage. Known for their agility, stealth, and precision.
+* [[Onion Knight]] - A versatile class that has no specific abilities, but can equip special equipment and various abilities based on other jobs.
+* [[Oracle]] - Uses divine powers to predict the future. Can use their predictions to guide their actions and strategies.
+* [[Paladin]] - Combines physical strength with white magic and can cover allies. Known for their high defense and healing abilities.
+* [[Pirate]] - Excels at sea-based activities. Can use their skills to navigate, fight, or find treasures.
+* [[Ranger]] - Specializes in tracking and hunting. Can use their skills to navigate, scout, or hunt.
+* [[Red Mage]] - A versatile character that can use both black and white magic. Can use these abilities to attack enemies and heal allies.
+* [[Samurai]] - A warrior who excels in swordsmanship. Can use their skills to deal heavy damage to enemies.
+* [[Scholar]] - A character that specializes in studying and understanding the world. Can use their knowledge to analyze enemies and provide strategic advice.
+* [[Summoner]] - Summons powerful creatures to fight. Can call upon different creatures for different effects.
+* [[Thief]] - Steals from enemies. Can use their agility and stealth to steal items or gold from enemies.
+* [[Time Mage]]  - Uses magic to manipulate time. Can speed up or slow down actions, providing strategic advantages.
+* [[Viking]] - A powerful warrior who excels in close combat. Known for their high attack power and durability.
+* [[Warrior]]  - Initial sword user class. Known for their high physical strength and durability.
+* [[White Mage]]  - Uses magic to heal allies. Can restore HP and remove negative status effects.
+* [[Wizard]] - A master of magic. Can cast powerful spells and has a deep understanding of magical theory.
