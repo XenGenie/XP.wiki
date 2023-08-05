@@ -20,11 +20,11 @@
 			* Upon completing an achievement, points are rewarded in the form of: XP, GP, & AP
 		* [[My Growth]]
 			* Shows user statistics
-			* [[Badges]]
-				* [[Badges]] are meant to be displayed on the users profile and represent reaching a monumental milestone.
+			* [[Portal_Badges]]
+				* [[Portal_Badges]] are meant to be displayed on the users profile and represent reaching a monumental milestone.
 		* [[My Notifications]]
 			* Important notifications such as upcoming [[achievements]], [[abilities]] at risk of expiring.
-		* [[Party]]
+		* [[Portal_Party]]
 			* A leaderboard of everyone's statistics.
 	* [[My Home]]
 		* [[Calendar]]
@@ -45,7 +45,7 @@
 		* [[Hosptial]]
 		* [[Temple]]
 		* [[Town Hall]]
-			* List of things happening such as [[badges]], [[accessories]] purchased, or [[abilities]] gained.
+			* List of things happening such as [[Portal_Badges]], [[accessories]] purchased, or [[abilities]] gained.
 		* [[The World]]
 	* The World
 		* [[Hometown]]

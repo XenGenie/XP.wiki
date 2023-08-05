@@ -19,9 +19,9 @@
 		* [[My Equipment]]
 		* [[My Quests]]
 		* [[My Growth]]
-			* [[Badges]]
+			* [[Portal_Badges]]
 		* [[My Notifications]]
-		* [[Party]]				
+		* [[Portal_Party]]				
 	* [[My Home]]
 		* [[Calendar]]
 		* [[Rest Up]]
@@ -48,6 +48,6 @@
 		* [[Swamp]]
 		* [[Ice Fortress]]
 	* The Dungeon
-		* [[Battle System]]
+		* [[Portal_Dungeon_Battle System]]
 
 
