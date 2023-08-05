@@ -73,11 +73,11 @@
 * [[Sniper]] - Specializes in long-range attacks. Known for their accuracy and precision.
 * [[Soldier]] - A physical fighter who uses various attacks. Known for their strength and combat skills.
 * [[Solider]] - A physical class that relies exclusively on high defense and attack. Known for their ability to withstand heavy attacks and protect allies.
-* [[Sorceror]]
-* [[Spellblade]]
-* [[Squire]]
-* [[Summoner]] - Summons huge monsters to fight
-* [[Sword Saint/Holy Swordsman]]
+* [[Sorceror]] - A master of magic. Can cast powerful spells and has a deep understanding of magical theory.
+* [[Spellblade]] - Combines magic with swordplay. Can imbue their sword with different magical effects.
+* [[Squire]] - A novice warrior. Known for their versatility and ability to adapt to different situations.
+* [[Summoner]] - Summons powerful creatures to fight. Can call upon different creatures for different effects.
+* [[Sword Saint/Holy Swordsman]] - A master swordsman. Known for their exceptional swordsmanship and combat skills.
 * [[Tailor]]
 * [[Templar]]
 * [[Thief]] - Steals from enemy
