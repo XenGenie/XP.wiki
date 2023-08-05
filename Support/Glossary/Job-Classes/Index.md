@@ -3,11 +3,11 @@
 * [[Arcanist]] - Craftsman who has knowledge of a manufacturing secret. Can create powerful magical items.
 * [[Archer]] - Uses bows and arrows. Excels at long-range attacks.
 * [[Arithmetician/Calculator]] - Uses mathematical calculations to cast spells.
-* [[Bard]] - Sings to cause effects
-* [[Beastmaster]] - Controls other monsters
-* [[Berserker]] - Acts uncontrollably
-* [[Black Mage]] - Uses magic to harm enemies
-* [[Black Wizard]]
+* [[Bard]] - Sings to cause effects. Uses music to buff allies or debuff enemies.
+* [[Beastmaster]] - Controls other monsters. Can tame and command beasts in battle.
+* [[Berserker]] - Acts uncontrollably. Trades control for increased power and speed.
+* [[Black Mage]] - Uses magic to harm enemies. Specializes in offensive magic spells.
+* [[Black Wizard]] - An advanced form of the Black Mage. Casts more powerful offensive spells.
 * [[Blacksmith]]
 * [[Blue Mage]] - Learns enemy skills
 * [[Chemist]] - Uses items more effectively
