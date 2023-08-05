@@ -2,10 +2,9 @@ This file provides a categorization of the various job classes in the game. Each
 
 * **Basic Class Group**
   * This group includes the basic classes that players can choose when they start the game.
-  * [[Novice Mage]]
-  * [[Squire]]
-  * [[Rookie]]
-  * [[Scout]]
+  * [[Warrior]]
+  * [[Mage]]
+  * [[Rogue]]
   * [[Apprentice]]
 
 * **Warrior Class Tree**
@@ -118,7 +117,6 @@ This file provides a categorization of the various job classes in the game. Each
   * [[Priest]]
   * [[Bishop]]
   * [[Agent]]
-  * [[Rogue]]
   * [[Shaman]]
   * [[Sky Pirate]]
   * [[Specialist]]
