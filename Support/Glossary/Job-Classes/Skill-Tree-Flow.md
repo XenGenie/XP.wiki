@@ -1,14 +1,14 @@
 ```mermaid
 graph TB
-    A[Basic Class Group]
-    B[Intermediate Class Group]
-    C[Advanced Class Group]
-    D[Specialist Class Group]
-    E[Expert Class Group]
-    F[Master Class Group]
-    G[Legendary Class Group]
-    H[Epic Class Group]
-    I[Ultimate Class]
+    A[Basic Class (Level 5)]
+    B[Intermediate Class (Level 10)]
+    C[Advanced Class (Level 15)]
+    D[Specialist Class (Level 20)]
+    E[Expert Class (Level 25)]
+    F[Master Class (Level 30)]
+    G[Legendary Class (Level 35)]
+    H[Epic Class (Level 40)]
+    I[Ultimate Class (Level 50)]
 
     A --> B
     B --> C
@@ -19,32 +19,26 @@ graph TB
     G --> H
     H --> I
 
-    subgraph Basic Class Group
-        NoviceMage[Novice Mage]
-        Squire[Squire]
-        Rookie[Rookie]
-        Scout[Scout]
-        Apprentice[Apprentice]
-    end
-
-    subgraph Intermediate Class Group
-        WhiteMage[White Mage]
-        GreenMage[Green Mage]
+    subgraph Warrior Class Progression
         Warrior[Warrior]
-        Thief[Thief]
-        Ranger[Ranger]
+        Dragoon[Dragoon]
+        Knight[Knight]
+        Berserker[Berserker]
+        Gladiator[Gladiator]
+        Champion[Champion]
+        Hero[Hero]
+        Legend[Legend]
+        Immortal[Immortal]
     end
 
-    WhiteMage -- "Novice Mage + Apprentice" --> NoviceMage
-    WhiteMage -- "Novice Mage + Apprentice" --> Apprentice
-    GreenMage -- "Novice Mage + Scout" --> NoviceMage
-    GreenMage -- "Novice Mage + Scout" --> Scout
-    Warrior -- "Squire + Apprentice" --> Squire
-    Warrior -- "Squire + Apprentice" --> Apprentice
-    Thief -- "Rookie + Squire" --> Rookie
-    Thief -- "Rookie + Squire" --> Squire
-    Ranger -- "Scout + Rookie" --> Scout
-    Ranger -- "Scout + Rookie" --> Rookie
+    Warrior -- "Warrior" --> Dragoon
+    Dragoon -- "Warrior + Monk" --> Knight
+    Knight -- "Warrior + Paladin" --> Berserker
+    Berserker -- "Warrior + Barbarian" --> Gladiator
+    Gladiator -- "Warrior + Knight + Monk Level 20 + Mage Level 15" --> Champion
+    Champion -- "Gladiator + Warlock + Archmage Level 30 + Thief Level 25" --> Hero
+    Hero -- "Champion + Phantom" --> Legend
+    Legend -- "Hero + Pugilist" --> Immortal
 
     subgraph Warrior Class Tree
         Fighter[Fighter]
