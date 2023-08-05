@@ -8,11 +8,11 @@
 * [[Berserker]] - Acts uncontrollably. Trades control for increased power and speed.
 * [[Black Mage]] - Uses magic to harm enemies. Specializes in offensive magic spells.
 * [[Black Wizard]] - An advanced form of the Black Mage. Casts more powerful offensive spells.
-* [[Blacksmith]]
-* [[Blue Mage]] - Learns enemy skills
-* [[Chemist]] - Uses items more effectively
-* [[Dancer]] - Dances to cause effects
-* [[Dark Knight]] - Sacrifices self to cause damage
+* [[Blacksmith]] - Specializes in crafting and repairing weapons and armor.
+* [[Blue Mage]] - Learns enemy skills. Can mimic abilities of monsters they've encountered.
+* [[Chemist]] - Uses items more effectively. Can concoct potions and remedies from various ingredients.
+* [[Dancer]] - Dances to cause effects. Can use dance moves to buff allies or debuff enemies.
+* [[Dark Knight]] - Sacrifices self to cause damage. Can use their own HP to unleash powerful attacks.
 * [[Defender]]
 * [[Devout]]
 * [[Divine Knight]]
