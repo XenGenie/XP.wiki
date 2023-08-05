@@ -109,8 +109,15 @@ This document provides an organized overview of the various job classes in the g
 			* Ultimate (Level 50): [[Magnate]] (Tycoon + Immortal)
 	* **Crafting Classes**
 		* **Alchemist**
-			* Unlocks at Level 5: [[Arcanist]], [[Blacksmith]], [[Tailor]], [[Tinker]], [[Chemist]]
-			* Unlocks at Level 10 (combined with other classes): [[Engineer]] (Alchemist + Blacksmith), [[Machinist]] (Alchemist + Tinker), [[Gadgeteer]] (Alchemist + Arcanist), [[Miller]] (Alchemist + Farmer)
+			* Basic (Level 5): [[Arcanist]], [[Blacksmith]], [[Tailor]], [[Tinker]], [[Chemist]]
+			* Intermediate (Level 10): [[Engineer]] (Alchemist + Blacksmith), [[Machinist]] (Alchemist + Tinker), [[Gadgeteer]] (Alchemist + Arcanist), [[Miller]] (Alchemist + Farmer)
+			* Advanced (Level 15): [[Artificer]] (Alchemist + Engineer)
+			* Specialist (Level 20): [[Metallurgist]] (Alchemist + Blacksmith)
+			* Expert (Level 25): [[Master Craftsman]] (Alchemist + Metallurgist Level 20)
+			* Master (Level 30): [[Grand Artisan]] (Master Craftsman + Champion Level 30)
+			* Legendary (Level 35): [[Elder Artisan]] (Grand Artisan + Hero)
+			* Epic (Level 40): [[Mythical Artisan]] (Elder Artisan + Legend)
+			* Ultimate (Level 50): [[Divine Artisan]] (Mythical Artisan + Immortal)
 	- **Spiritual and Mystical**
 		- Unlocks at Level 5: [[Priest]] (White Mage), [[Bishop]] (Priest + Scholar), [[Shaman]] (Priest + Wildkeeper), [[Seer]] (White Mage), [[Warlock]] (Black Mage), [[Sorcerer]] (Black Mage), [[Necromancer]] (Black Mage)
 	- **Physical Combat Specialists**
