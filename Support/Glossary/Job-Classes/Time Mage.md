@@ -1,7 +1,5 @@
-A time Mage is able to manipulate time and space. 
+In our application, a Time Mage is a character that specializes in manipulating time and space. They can use these abilities to extend activities or suspend achievements, providing strategic advantages in the game. The extent of their time manipulation abilities increases as their job level increases.
 
-[[Abilities]] that can be unlocked would be: 
-Extend Activity +5
-Suspend Achievement +1 day
-
-As a time [[mages]] level increases, the length of time they’re able to manipulate will also increase.
+Abilities that can be unlocked include:
+- Extend Activity +5: Allows the Time Mage to extend the duration of an activity by 5 units.
+- Suspend Achievement +1 day: Allows the Time Mage to suspend the completion of an achievement by 1 day.
