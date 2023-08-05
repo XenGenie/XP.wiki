@@ -53,11 +53,11 @@
 * [[Mystic/Oracle]] - Uses mystical powers to predict and manipulate the future. Can use their powers to gain strategic advantages.
 * [[Ninja]] - Throws items to cause damage. Known for their agility, stealth, and precision.
 * [[Oracle]] - Uses divine powers to predict the future. Can use their predictions to guide their actions and strategies.
-* [[Orator/Mediator]]
-* [[Paladin]] - Combines physical strength with white magic and can cover allies.
-* [[Pirate]]
-* [[Puppetmaster]]
-* [[Rancher]]
+* [[Orator/Mediator]] - Facilitates communication and negotiation. Can use their skills to resolve conflicts or gain advantages.
+* [[Paladin]] - Combines physical strength with white magic and can cover allies. Known for their high defense and healing abilities.
+* [[Pirate]] - Excels at sea-based activities. Can use their skills to navigate, fight, or find treasures.
+* [[Puppetmaster]] - Controls puppets to perform tasks or attack enemies. Can use different types of puppets for different situations.
+* [[Rancher]] - Specializes in raising and taking care of animals. Can use their animals for resources or assistance in tasks.
 * [[Ranger]]
 * [[Raptor]]
 * [[Ravager]]
