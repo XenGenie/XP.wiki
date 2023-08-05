@@ -67,3 +67,31 @@ This document provides a categorized overview of the various job classes in the 
     - Unlocks at Level 5: [[Wildkeeper]] (Beastmaster)
   - **Light and Dark Path**
     - Unlocks at Level 5: [[Warrior of Light]] (Monk + White Mage), [[Netherseer]] (Dark Knight + Necromancer), [[Skyseer]] (Warrior of Light + Seer)
+
+* **Quest Unlocked Classes**
+  * **Paladin**
+    - Unlocks after: Completing the "Knight's Honor" quest as a Warrior.
+
+  * **Dark Knight**
+    - Unlocks after: Completing the "A Shadowy Path" quest as a Warrior.
+
+  * **Sky Pirate**
+    - Unlocks after: Completing the "Sky's The Limit" quest as a Thief + Corsair.
+
+  * **Necromancer**
+    - Unlocks after: Completing the "Dark Arts" quest as a Black Mage.
+
+  * **Rune Fencer**
+    - Unlocks after: Completing the "Engraved Future" quest as a Viking + Warrior.
+
+  * **Gadgeteer**
+    - Unlocks after: Completing the "Tinkering With Magic" quest as an Alchemist + Arcanist.
+
+  * **Skyseer**
+    - Unlocks after: Completing the "Heavens Above" quest as a Warrior of Light + Seer.
+
+  * **Netherseer**
+    - Unlocks after: Completing the "Depths Below" quest as a Dark Knight + Necromancer.
+
+  * **Windwalker**
+    - Unlocks after: Completing the "Riding the Wind" quest as a Monk + Dancer.
