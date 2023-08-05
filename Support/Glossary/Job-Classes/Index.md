@@ -108,11 +108,11 @@
 * [[Full Throttle]] - Uses high-speed attacks to overwhelm enemies. Known for their high attack speed and mobility.
 * [[Fusilier]] - Specializes in using firearms. Known for their long-range attacks and high damage output.
 * [[Agent]] - Uses stealth and deception to confuse enemies. Known for their agility and ability to evade attacks.
-* [[Bishop]]
-* [[Black Belt]]
-* [[Priest]]
-* [[Seeq/War-chief]]
-* [[Parivir]]
+* [[Bishop]] - Uses holy magic to heal allies and smite enemies. Known for their high healing abilities and ability to protect allies.
+* [[Black Belt]] - A master of martial arts. Known for their high physical strength and agility.
+* [[Priest]] - Uses divine magic to heal allies and provide support. Known for their high healing abilities and ability to remove negative status effects.
+* [[Seeq/War-chief]] - A powerful warrior who leads others into battle. Known for their high attack power and leadership abilities.
+* [[Parivir]] - A warrior who excels in using various weapons. Known for their versatility and high attack power.
 * [[Necromancer]]
 * [[Netherseer/Hell Knight]]
 * [[Ninja/Assassin]]
