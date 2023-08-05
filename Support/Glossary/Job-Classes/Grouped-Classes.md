@@ -3,67 +3,54 @@ This file provides a categorization of the various job classes in the game. Each
 * **Basic Class Group**
   * This group includes the basic classes that players can choose when they start the game.
   * [[Warrior]]
-  * [[Mage]]
-  * [[Rogue]]
-  * [[Apprentice]]
+  * [[Monk]]
+  * [[White Mage]]
+  * [[Black Mage]]
+  * [[Red Mage]]
+  * [[Thief]]
 
-* **Warrior Class Tree**
-  * This tree includes classes that specialize in physical combat and melee attacks.
-  * **Basic Warrior Classes**
-    * [[Fighter]]
-    * [[Gladiator]]
-  * **Advanced Warrior Classes**
-    * [[Master]]
-    * [[Knight]]
-    * [[Soldier]]
-    * [[Samurai]]
-    * [[Parivir]]
-  * **Master Warrior Classes**
-    * [[Master Monk]]
-    * [[Sword Saint/Holy Swordsman]]
-    * [[Warrior/Champion]]
-  * **Specialized Warrior Classes**
-    * [[Dark Knight]]
-    * [[Defender]]
-    * [[Divine Knight]]
-    * [[Dragon Knight/Dragoon]]
-    * [[Fell Knight/Dark Knight]]
-    * [[Holy Knight]]
-    * [[Magic Knight]]
-    * [[Netherseer/Hell Knight]]
-    * [[Paladin]]
-    * [[Ravager]]
-    * [[Rune Knight]]
-    * [[Templar]]
-    * [[Warrior of Light]]
+* **Advanced Class Group**
+  * This group includes the advanced classes that players can unlock as they progress in the game.
+  * [[Paladin]]
+  * [[Dark Knight]]
+  * [[Beastmaster]]
+  * [[Bard]]
+  * [[Ranger]]
+  * [[Samurai]]
+  * [[Ninja]]
+  * [[Dragoon]]
+  * [[Summoner]]
+  * [[Blue Mage]]
+  * [[Corsair]]
+  * [[Puppetmaster]]
+  * [[Dancer]]
+  * [[Scholar]]
+  * [[Geomancer]]
+  * [[Rune Fencer]]
 
-* **Magic Class Tree**
-  * This tree includes classes that specialize in magic attacks and spells.
-  * **Basic Magic Users**
-    * [[Black Mage]]
-    * [[White Mage]]
-    * [[Red Mage]]
-    * [[Blue Mage]]
-  * **Advanced Magic Users**
-    * [[Black Wizard]]
-    * [[White Wizard]]
-    * [[Red Wizard]]
-    * [[Devout]]
-  * **Specialized Magic Users**
-    * [[Elementalist]]
-    * [[Geomancer]]
-    * [[Illusionist]]
-    * [[Mystic/Oracle]]
-    * [[Oracle]]
-    * [[Seer]]
-    * [[Skyseer/Heaven Knight]]
-    * [[Time Mage]]
-    * [[Necromancer]]
-    * [[Psychicer]]
-    * [[Sorcerer]]
-    * [[Warlock]]
-    * [[Warmage]]
-    * [[Witch of the Coven]]
+* **Specialized Class Group**
+  * This group includes the specialized classes that have unique abilities and characteristics.
+  * [[Monk]]
+  * [[White Mage]]
+  * [[Black Mage]]
+  * [[Red Mage]]
+  * [[Thief]]
+  * [[Paladin]]
+  * [[Dark Knight]]
+  * [[Beastmaster]]
+  * [[Bard]]
+  * [[Ranger]]
+  * [[Samurai]]
+  * [[Ninja]]
+  * [[Dragoon]]
+  * [[Summoner]]
+  * [[Blue Mage]]
+  * [[Corsair]]
+  * [[Puppetmaster]]
+  * [[Dancer]]
+  * [[Scholar]]
+  * [[Geomancer]]
+  * [[Rune Fencer]]
 
 * **Ranged Class Tree**
   * This tree includes classes that specialize in ranged attacks.
