@@ -58,11 +58,11 @@
 * [[Pirate]] - Excels at sea-based activities. Can use their skills to navigate, fight, or find treasures.
 * [[Puppetmaster]] - Controls puppets to perform tasks or attack enemies. Can use different types of puppets for different situations.
 * [[Rancher]] - Specializes in raising and taking care of animals. Can use their animals for resources or assistance in tasks.
-* [[Ranger]]
-* [[Raptor]]
-* [[Ravager]]
-* [[Red Mage]] - Can cast white and black magic
-* [[Red Wizard]]
+* [[Ranger]] - Specializes in tracking and hunting. Can use their skills to navigate, scout, or hunt.
+* [[Raptor]] - Excels at aerial combat. Can use their flying abilities to attack from above or evade attacks.
+* [[Ravager]] - A powerful warrior who excels in causing destruction. Known for their high attack power and destructive abilities.
+* [[Red Mage]] - A versatile character that can use both black and white magic. Can use these abilities to attack enemies and heal allies.
+* [[Red Wizard]] - An advanced form of the Red Mage. Can cast more powerful spells and has a deeper understanding of magic.
 * [[Runeseeker]]
 * [[Sage]]
 * [[Samurai]] - Throws money at enemy to cause damage
