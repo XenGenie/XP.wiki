@@ -98,7 +98,15 @@ This document provides an organized overview of the various job classes in the g
 			* Ultimate (Level 50): [[Beast Titan]] (Beast God + Immortal)
 	* **Trade and Commerce Classes**
 		* **Merchant**
-			* Unlocks at Level 5: [[Farmer]], [[Festival-Goer]], [[Fisherman]]
+			* Basic (Level 5): [[Farmer]], [[Festival-Goer]], [[Fisherman]]
+			* Intermediate (Level 10): [[Trader]] (Merchant + Farmer), [[Salesman]] (Merchant + Festival-Goer)
+			* Advanced (Level 15): [[Marketer]] (Merchant + Trader)
+			* Specialist (Level 20): [[Retailer]] (Merchant + Salesman)
+			* Expert (Level 25): [[Wholesaler]] (Merchant + Retailer Level 20)
+			* Master (Level 30): [[Distributor]] (Wholesaler + Champion Level 30)
+			* Legendary (Level 35): [[Franchiser]] (Distributor + Hero)
+			* Epic (Level 40): [[Tycoon]] (Franchiser + Legend)
+			* Ultimate (Level 50): [[Magnate]] (Tycoon + Immortal)
 	* **Crafting Classes**
 		* **Alchemist**
 			* Unlocks at Level 5: [[Arcanist]], [[Blacksmith]], [[Tailor]], [[Tinker]], [[Chemist]]
