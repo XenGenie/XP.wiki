@@ -19,27 +19,40 @@ graph TB
     G --> H
     H --> I
 
-    subgraph Warrior Class Progression
+    subgraph Basic Class Progression
         Warrior[Warrior]
-        Dragoon[Dragoon]
-        Knight[Knight]
-        Berserker[Berserker]
-        Gladiator[Gladiator]
-        Champion[Champion]
-        Hero[Hero]
-        Legend[Legend]
-        Immortal[Immortal]
+        Monk[Monk]
+        Mage[Mage]
+        Thief[Thief]
+        WhiteMage[White Mage]
+        BlackMage[Black Mage]
+        StealthAndEspionage[Stealth and Espionage]
+        Archer[Archer]
+        Beastmaster[Beastmaster]
+        Merchant[Merchant]
+        Alchemist[Alchemist]
+        SpiritualAndMystical[Spiritual and Mystical]
+        PhysicalCombatSpecialists[Physical Combat Specialists]
+        SupportAndUtility[Support and Utility]
+        BeastAndEnvironmentInteraction[Beast and Environment Interaction]
+        LightAndDarkPath[Light and Dark Path]
     end
 
-    Warrior --> Dragoon
-    Dragoon --> Knight
-    Knight --> Berserker
-    Berserker --> Gladiator
-    Gladiator --> Champion
-    Champion --> Hero
-    Hero --> Legend
-    Legend --> Immortal
-
+    Warrior --> Monk
+    Monk --> Mage
+    Mage --> Thief
+    Thief --> WhiteMage
+    WhiteMage --> BlackMage
+    BlackMage --> StealthAndEspionage
+    StealthAndEspionage --> Archer
+    Archer --> Beastmaster
+    Beastmaster --> Merchant
+    Merchant --> Alchemist
+    Alchemist --> SpiritualAndMystical
+    SpiritualAndMystical --> PhysicalCombatSpecialists
+    PhysicalCombatSpecialists --> SupportAndUtility
+    SupportAndUtility --> BeastAndEnvironmentInteraction
+    BeastAndEnvironmentInteraction --> LightAndDarkPath
 ```
 Key:
 - Basic Class: Level 5
