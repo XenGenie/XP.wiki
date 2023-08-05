@@ -13,12 +13,12 @@ This document provides an organized overview of the various job classes in the g
 		* Ultimate (Level 50): [[Immortal]] (Legend + Seer)
 	* ### Monk
 		* Basic (Level 5): [[Master Monk]]
-		* Intermediate (Level 10): [[Dragoon]] (Monk + Warrior)
-		* Advanced (Level 15): [[Shaolin]] (Monk + Master Monk)
-		* Specialist (Level 20): [[Brawler]] (Monk + Shaolin)
-		* Expert (Level 25): [[Pugilist]] (Monk + Brawler)
-		* Master (Level 30): [[Boxer]] (Pugilist + Phantom Level 30 + Warrior Level 25)
-		* Legendary (Level 35): [[Grandmaster]] (Boxer + Mage Level 30)
+		* Intermediate (Level 10): [[Dragoon]] (Master Monk + Samurai)
+		* Advanced (Level 15): [[Shaolin]] (Master Monk + Shaolin)
+		* Specialist (Level 20): [[Brawler]] (Master Monk + Brawler)
+		* Expert (Level 25): [[Pugilist]] (Master Monk + Brawler)
+		* Master (Level 30): [[Boxer]] (Pugilist + Phantom Level 30 + Samurai Level 25)
+		* Legendary (Level 35): [[Grandmaster]] (Boxer + White Mage Level 30)
 		* Epic (Level 40): [[Legend]] (Champion)
 		* Ultimate (Level 50): [[Immortal]] (Legend)
 	* ### Mage
