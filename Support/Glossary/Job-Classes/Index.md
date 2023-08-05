@@ -78,11 +78,11 @@
 * [[Squire]] - A novice warrior. Known for their versatility and ability to adapt to different situations.
 * [[Summoner]] - Summons powerful creatures to fight. Can call upon different creatures for different effects.
 * [[Sword Saint/Holy Swordsman]] - A master swordsman. Known for their exceptional swordsmanship and combat skills.
-* [[Tailor]]
-* [[Templar]]
-* [[Thief]] - Steals from enemy
-* [[Time Mage]]  - Uses magic to speed up or slow down actions
-* [[Tinker]]
+* [[Tailor]] - Specializes in crafting clothes and armors. Can create different types of clothes for different effects.
+* [[Templar]] - A holy warrior. Known for their high defense and ability to smite enemies with holy power.
+* [[Thief]] - Steals from enemies. Can use their agility and stealth to steal items or gold from enemies.
+* [[Time Mage]]  - Uses magic to manipulate time. Can speed up or slow down actions, providing strategic advantages.
+* [[Tinker]] - Crafts various gadgets and devices. Can use their inventions to attack enemies or support allies.
 * [[Trainer]]
 * [[Trickster]]
 * [[Warrior]]  - Initial sword user class.
