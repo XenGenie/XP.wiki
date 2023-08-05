@@ -39,16 +39,23 @@ This document provides an organized overview of the various job classes in the g
     * Epic (Level 40): [[Prophet]] (Sage)
     * Ultimate (Level 50): [[Oracle]] (Prophet)
 
-  * **Thief** 
+  * **Thief**
     * Basic (Level 5): [[Agent]], [[Rogue]], [[Corsair]]
-    * Intermediate (Level 10): [[Sky Pirate]] (Thief + Corsair)
-    * Advanced (Level 15): [[Assassin]] (Thief + Agent)
-    * Specialist (Level 20): [[Ninja]] (Thief + Assassin)
-    * Expert (Level 25): [[Shadow]] (Thief + Ninja)
-    * Master (Level 30): [[Phantom]] (Shadow + Boxer Level 30)
-    * Legendary (Level 35): [[Infiltrator]] (Phantom + Warrior Level 30)
-    * Epic (Level 40): [[Saboteur]] (Infiltrator + Monk Level 30 + Mage Level 30)
-    * Ultimate (Level 50): [[Master Thief]] (Saboteur)
+    * Intermediate (Level 10): [[Sky Pirate]] (Thief + Corsair), [[Assassin]] (Thief + Agent)
+    * Advanced (Level 15): [[Shadow]] (Thief + Assassin)
+    * Specialist (Level 20): [[Ninja]] (Shadow + Sky Pirate)
+    * Expert (Level 25): [[Phantom]] (Ninja + Shadow Level 20)
+    * Master (Level 30): [[Ghost]] (Phantom + Champion Level 30)
+    * Legendary (Level 35): [[Wraith]] (Ghost + Hero)
+    * Epic (Level 40): [[Specter]] (Wraith + Legend)
+    * Ultimate (Level 50): [[Poltergeist]] (Specter + Immortal)
+    * Advanced (Level 15): [[Shadow]] (Thief + Assassin)
+    * Specialist (Level 20): [[Ninja]] (Shadow + Sky Pirate)
+    * Expert (Level 25): [[Phantom]] (Ninja + Shadow Level 20)
+    * Master (Level 30): [[Ghost]] (Phantom + Champion Level 30)
+    * Legendary (Level 35): [[Wraith]] (Ghost + Hero)
+    * Epic (Level 40): [[Specter]] (Wraith + Legend)
+    * Ultimate (Level 50): [[Poltergeist]] (Specter + Immortal)
 
 * **Support Classes**
   * Note: Additional classes or advancements beyond Level 10 will be added in future updates.
@@ -88,23 +95,7 @@ This document provides an organized overview of the various job classes in the g
     * Epic (Level 40): [[Demon]] (Warlock King + Legend)
     * Ultimate (Level 50): [[Archdemon]] (Demon + Immortal)
 
-  * **Thief**
-    * Basic (Level 5): [[Agent]], [[Rogue]], [[Corsair]]
-    * Intermediate (Level 10): [[Sky Pirate]] (Thief + Corsair), [[Assassin]] (Thief + Agent)
-    * Advanced (Level 15): [[Shadow]] (Thief + Assassin)
-    * Specialist (Level 20): [[Ninja]] (Shadow + Sky Pirate)
-    * Expert (Level 25): [[Phantom]] (Ninja + Shadow Level 20)
-    * Master (Level 30): [[Ghost]] (Phantom + Champion Level 30)
-    * Legendary (Level 35): [[Wraith]] (Ghost + Hero)
-    * Epic (Level 40): [[Specter]] (Wraith + Legend)
-    * Ultimate (Level 50): [[Poltergeist]] (Specter + Immortal)
-    * Advanced (Level 15): [[Shadow]] (Thief + Assassin)
-    * Specialist (Level 20): [[Ninja]] (Shadow + Sky Pirate)
-    * Expert (Level 25): [[Phantom]] (Ninja + Shadow Level 20)
-    * Master (Level 30): [[Ghost]] (Phantom + Champion Level 30)
-    * Legendary (Level 35): [[Wraith]] (Ghost + Hero)
-    * Epic (Level 40): [[Specter]] (Wraith + Legend)
-    * Ultimate (Level 50): [[Poltergeist]] (Specter + Immortal)
+  * 
 
 * **Specialty Classes**
   - **Stealth and Espionage**
