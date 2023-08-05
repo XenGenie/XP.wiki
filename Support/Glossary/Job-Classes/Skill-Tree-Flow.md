@@ -11,7 +11,7 @@ graph TB
     I -->|Knight| M[Black Mage]
     J -->|Warrior| N[Monk]
     K -->|Adventurer| O[Geomancer]
-    L -->|Alchemist| P[Beastmaster]
+    L -->|Alchemist| P[Beastmaster]a
     M -->|Monk| Q[Time Mage]
     N -->|Knight| R[Berserker]
     O -->|Beastmaster| S[Bard]
