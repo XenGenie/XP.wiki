@@ -1,8 +1,9 @@
-* **Beginner Classes**
-  * [[Warrior]]
+* **Basic Class Group**
+  * [[Novice Mage]]
   * [[Squire]]
-  * [[Freelancer]]
-  * [[Onion Knight]]
+  * [[Rookie]]
+  * [[Scout]]
+  * [[Apprentice]]
 
 * **Advanced Warrior Classes**
   * [[Fighter]]
