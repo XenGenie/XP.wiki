@@ -1,8 +1,8 @@
-* [[Alchemist]]
-* [[Animist]]
-* [[Arcanist]] - Craftsman who has knowledge of a manufacturing secret
-* [[Archer]] - Uses bows and arrows
-* [[Arithmetician/Calculator]]
+* [[Alchemist]] - Specializes in creating potions and magical items.
+* [[Animist]] - Has the ability to communicate with and control animals.
+* [[Arcanist]] - Craftsman who has knowledge of a manufacturing secret. Can create powerful magical items.
+* [[Archer]] - Uses bows and arrows. Excels at long-range attacks.
+* [[Arithmetician/Calculator]] - Uses mathematical calculations to cast spells.
 * [[Bard]] - Sings to cause effects
 * [[Beastmaster]] - Controls other monsters
 * [[Berserker]] - Acts uncontrollably
