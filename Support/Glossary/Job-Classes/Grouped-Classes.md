@@ -117,25 +117,16 @@ This document provides an organized overview of the various job classes in the g
 			* Legendary (Level 35): [[Elder Artisan]] (Grand Artisan + Hero)
 			* Epic (Level 40): [[Mythical Artisan]] (Elder Artisan + Legend)
 			* Ultimate (Level 50): [[Divine Artisan]] (Mythical Artisan + Immortal)
-* **Spiritual and Mystical Classes**
-	* **Priest**
-		* Basic (Level 5): [[Bishop]] (Priest + Scholar), [[Shaman]] (Priest + Wildkeeper), [[Seer]] (White Mage), [[Warlock]] (Black Mage), [[Sorcerer]] (Black Mage), [[Necromancer]] (Black Mage)
-* **Physical Combat Specialist Classes**
-	* **Warrior**
-		* Basic (Level 5): [[Viking]], [[Champion]] (Monk), [[Master Monk]] (Monk), [[Rune Knight]] (Samurai), [[Spell Fencer]] (Warrior + Mage), [[Warmage]] (Warrior + Mage)
-* **Support and Utility Classes**
-	* **Bard**
-		* Basic (Level 5): [[Specialist]] (Bard + Dancer), [[Mime]], [[Windwalker]] (Monk + Dancer)
-* **Beast and Environment Interaction Classes**
-	* **Beastmaster**
-		* Basic (Level 5): [[Wildkeeper]]
-* **Light and Dark Path Classes**
-	* **Monk**
-		* Basic (Level 5): [[Warrior of Light]] (Monk + White Mage)
-	* **Dark Knight**
-		* Basic (Level 5): [[Netherseer]] (Dark Knight + Necromancer)
-	* **Warrior of Light**
-		* Basic (Level 5): [[Skyseer]] (Warrior of Light + Seer)
+	- **Spiritual and Mystical**
+		- Unlocks at Level 5: [[Priest]] (White Mage), [[Bishop]] (Priest + Scholar), [[Shaman]] (Priest + Wildkeeper), [[Seer]] (White Mage), [[Warlock]] (Black Mage), [[Sorcerer]] (Black Mage), [[Necromancer]] (Black Mage)
+	- **Physical Combat Specialists**
+		- Unlocks at Level 5: [[Viking]] (Warrior), [[Champion]] (Monk), [[Master Monk]] (Monk), [[Rune Knight]] (Samurai), [[Spell Fencer]] (Warrior + Mage), [[Warmage]] (Warrior + Mage)
+	- **Support and Utility**
+		- Unlocks at Level 5: [[Specialist]] (Bard + Dancer), [[Mime]], [[Windwalker]] (Monk + Dancer)
+	- **Beast and Environment Interaction**
+		- Unlocks at Level 5: [[Wildkeeper]] (Beastmaster)
+	- **Light and Dark Path**
+		- Unlocks at Level 5: [[Warrior of Light]] (Monk + White Mage), [[Netherseer]] (Dark Knight + Necromancer), [[Skyseer]] (Warrior of Light + Seer)
 	* **Quest Unlocked Classes**
 	* Note: The level requirements and prerequisites for these quests will be provided in the individual quest descriptions.
 	* **Paladin**
