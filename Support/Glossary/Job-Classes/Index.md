@@ -28,11 +28,11 @@
 * [[Geomancer]] - Uses spells related to battlefield. Can manipulate the terrain to their advantage.
 * [[Gladiator]] - A powerful warrior who excels in close combat. Known for their high attack power and durability.
 * [[Gun Mage]] - Combines magic with gunplay. Can imbue their bullets with different magical effects.
-* [[Gunner]] - Uses rifles or pistols
-* [[Hermetic]]
-* [[Holy Knight]]
-* [[Hunter]]
-* [[Illusionist]]
+* [[Gunner]] - Uses rifles or pistols. Known for their long-range attacks and high accuracy.
+* [[Hermetic]] - Uses ancient and mysterious magic. Can cast spells that are unknown to other classes.
+* [[Holy Knight]] - Uses holy power to smite enemies and protect allies. Known for their high defense and healing abilities.
+* [[Hunter]] - Specializes in tracking and trapping. Can use various traps and tracking skills to control the battlefield.
+* [[Illusionist]] - Uses illusions to confuse enemies. Can create illusions to distract enemies or hide allies.
 * [[Juggler]]
 * [[Knight]] - Physical class that relies exclusively on high defense and attack.
 * [[Lady Luck]]
