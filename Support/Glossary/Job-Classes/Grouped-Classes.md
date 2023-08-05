@@ -6,8 +6,8 @@ This document provides an organized overview of the various job classes in the g
     * Intermediate (Level 10): [[Dragoon]] (Warrior + Monk), [[Dark Knight]] (Warrior + Black Mage)
     * Advanced (Level 15): [[Knight]] (Warrior + Paladin)
     * Specialist (Level 20): [[Berserker]] (Warrior + Barbarian)
-    * Expert (Level 25): [[Gladiator]] (Warrior + Knight + Monk Level 20)
-    * Master (Level 30): [[Champion]] (Gladiator + Warlock + Archmage Level 30)
+    * Expert (Level 25): [[Gladiator]] (Warrior + Knight + Monk Level 20 + Mage Level 15)
+    * Master (Level 30): [[Champion]] (Gladiator + Warlock + Archmage Level 30 + Thief Level 25)
     * Legendary (Level 35): [[Hero]] (Champion + Phantom)
     * Epic (Level 40): [[Legend]] (Hero + Pugilist)
     * Ultimate (Level 50): [[Immortal]] (Legend + Seer)
@@ -18,8 +18,8 @@ This document provides an organized overview of the various job classes in the g
     * Advanced (Level 15): [[Shaolin]] (Monk + Master Monk)
     * Specialist (Level 20): [[Brawler]] (Monk + Shaolin)
     * Expert (Level 25): [[Pugilist]] (Monk + Brawler)
-    * Master (Level 30): [[Boxer]] (Pugilist + Phantom Level 30)
-    * Legendary (Level 35): [[Grandmaster]] (Boxer)
+    * Master (Level 30): [[Boxer]] (Pugilist + Phantom Level 30 + Warrior Level 25)
+    * Legendary (Level 35): [[Grandmaster]] (Boxer + Mage Level 30)
     * Epic (Level 40): [[Legend]] (Champion)
     * Ultimate (Level 50): [[Immortal]] (Legend)
 
@@ -29,8 +29,8 @@ This document provides an organized overview of the various job classes in the g
     * Advanced (Level 15): [[Sorcerer]] (Mage + Red Mage)
     * Specialist (Level 20): [[Wizard]] (Mage + Sorcerer)
     * Expert (Level 25): [[Warlock]] (Mage + Wizard)
-    * Master (Level 30): [[Archmage]] (Warlock + Champion Level 30)
-    * Legendary (Level 35): [[Sage]] (Archmage)
+    * Master (Level 30): [[Archmage]] (Warlock + Champion Level 30 + Monk Level 25)
+    * Legendary (Level 35): [[Sage]] (Archmage + Thief Level 30)
     * Epic (Level 40): [[Prophet]] (Sage)
     * Ultimate (Level 50): [[Oracle]] (Prophet)
 
@@ -41,8 +41,8 @@ This document provides an organized overview of the various job classes in the g
     * Specialist (Level 20): [[Ninja]] (Thief + Assassin)
     * Expert (Level 25): [[Shadow]] (Thief + Ninja)
     * Master (Level 30): [[Phantom]] (Shadow + Boxer Level 30)
-    * Legendary (Level 35): [[Infiltrator]] (Phantom)
-    * Epic (Level 40): [[Saboteur]] (Infiltrator)
+    * Legendary (Level 35): [[Infiltrator]] (Phantom + Warrior Level 30)
+    * Epic (Level 40): [[Saboteur]] (Infiltrator + Monk Level 30 + Mage Level 30)
     * Ultimate (Level 50): [[Master Thief]] (Saboteur)
 
 * **Support Classes**
