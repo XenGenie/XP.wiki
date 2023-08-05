@@ -118,7 +118,7 @@
 * [[Ninja/Assassin]] - Uses stealth and precision to eliminate enemies. Known for their agility, stealth, and ability to deal high damage to single targets.
 * [[Onion Knight]] - A versatile class that has no specific abilities, but can equip special equipment and various abilities based on other jobs.
 * [[Psychicer]] - Uses psychic abilities to manipulate the battlefield. Known for their ability to predict enemy actions and manipulate the minds of their enemies.
-* [[Songstress]]
-* [[Viking]]
-* [[Warmage]]
+* [[Songstress]] - Uses the power of song to inspire allies and demoralize enemies. Known for their ability to provide various buffs and debuffs.
+* [[Viking]] - A powerful warrior who excels in close combat. Known for their high attack power and durability.
+* [[Warmage]] - Combines magic with physical attacks. Known for their versatility and ability to adapt to different situations.
 
