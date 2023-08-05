@@ -11,9 +11,13 @@
   * [[Fighter]] - Physical fighter who uses various attacks.
   * [[Gladiator]] - A powerful warrior.
   * [[Master]] - A veteran warrior.
-  * [[Knight]] - Physical class that relies on high defense and attack.
+  * [[Knight]] - Physical class that relies exclusively on high defense and attack.
   * [[Soldier]] - A physical fighter who uses various attacks.
   * [[Solider]] - A physical class that relies exclusively on high defense and attack.
+  * [[Master Monk]] - A master of martial arts.
+  * [[Samurai]] - A warrior who excels in swordsmanship.
+  * [[Sword Saint/Holy Swordsman]] - A master swordsman.
+  * [[Parivir]] - A warrior who excels in using various weapons.
 
 * **Specialized Warrior Classes**
   * [[Samurai]] - A warrior who excels in swordsmanship.
