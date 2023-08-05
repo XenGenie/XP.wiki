@@ -87,7 +87,15 @@ This document provides an organized overview of the various job classes in the g
 	 ### TODO - Clean up below
 	* **Pet Handler Classes**
 		* *Beastmaster**
-			* Unlocks at Level 5: [[Puppetmaster]], [[Animist]], [[Wildkeeper]]
+			* Basic (Level 5): [[Puppetmaster]], [[Animist]], [[Wildkeeper]]
+			* Intermediate (Level 10): [[Tamer]] (Beastmaster + Puppetmaster), [[Herder]] (Beastmaster + Animist)
+			* Advanced (Level 15): [[Zookeeper]] (Beastmaster + Tamer)
+			* Specialist (Level 20): [[Whisperer]] (Beastmaster + Herder)
+			* Expert (Level 25): [[Beast Lord]] (Beastmaster + Whisperer Level 20)
+			* Master (Level 30): [[Beast King]] (Beast Lord + Champion Level 30)
+			* Legendary (Level 35): [[Beast Emperor]] (Beast King + Hero)
+			* Epic (Level 40): [[Beast God]] (Beast Emperor + Legend)
+			* Ultimate (Level 50): [[Beast Titan]] (Beast God + Immortal)
 	* **Trade and Commerce Classes**
 		* **Merchant**
 			* Unlocks at Level 5: [[Farmer]], [[Festival-Goer]], [[Fisherman]]
