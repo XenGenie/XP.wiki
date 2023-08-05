@@ -1,1 +1,1 @@
-[[Mages]]
+Job Classes in our application represent different roles or professions that characters can take on. Each Job Class has unique abilities, skills, and characteristics that can affect how the character interacts with the game environment and completes tasks. Examples of Job Classes include Mages, Warriors, Healers, etc. Players can choose a Job Class for their character based on their preferred playstyle or strategy.

@@ -1,0 +1,1 @@
+The My Home section in our application serves as the main hub or dashboard for the player. Here, players can view their character's stats, manage their inventory, check their progress on tasks, and access other important features of the game. The My Home section is designed to be user-friendly and intuitive, making it easy for players to navigate and manage their game progress.
