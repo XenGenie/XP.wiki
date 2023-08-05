@@ -128,3 +128,9 @@
   * [[Windwalker]] - Uses the power of wind to attack enemies and evade attacks. Known for their high mobility and aerial abilities.
   * [[Witch of the Coven]] - A master of dark magic. Known for their ability to cast powerful spells and manipulate the forces of darkness.
   * [[Yuna]] - Uses magic to heal allies and summon powerful creatures. Known for her high healing abilities and ability to call upon different creatures for assistance.
+
+* **Gun Users**
+  * [[Gun Mage]] - Combines magic with gunplay.
+  * [[Gunner]] - Uses rifles or pistols.
+  * [[Flintlock]] - Uses flintlock firearms.
+  * [[Fusilier]] - Specializes in using firearms.
