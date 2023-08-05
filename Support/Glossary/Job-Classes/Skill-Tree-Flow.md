@@ -1,14 +1,15 @@
 ```mermaid
+```mermaid
 graph TB
-    A[Basic Class (Level 5)]
-    B[Intermediate Class (Level 10)]
-    C[Advanced Class (Level 15)]
-    D[Specialist Class (Level 20)]
-    E[Expert Class (Level 25)]
-    F[Master Class (Level 30)]
-    G[Legendary Class (Level 35)]
-    H[Epic Class (Level 40)]
-    I[Ultimate Class (Level 50)]
+    A[Basic Class]
+    B[Intermediate Class]
+    C[Advanced Class]
+    D[Specialist Class]
+    E[Expert Class]
+    F[Master Class]
+    G[Legendary Class]
+    H[Epic Class]
+    I[Ultimate Class]
 
     A --> B
     B --> C
@@ -39,5 +40,17 @@ graph TB
     Champion --> Hero
     Hero --> Legend
     Legend --> Immortal
+
+```
+Key:
+- Basic Class: Level 5
+- Intermediate Class: Level 10
+- Advanced Class: Level 15
+- Specialist Class: Level 20
+- Expert Class: Level 25
+- Master Class: Level 30
+- Legendary Class: Level 35
+- Epic Class: Level 40
+- Ultimate Class: Level 50
 
 ```
