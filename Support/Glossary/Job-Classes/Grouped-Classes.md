@@ -73,40 +73,28 @@ This document provides an organized overview of the various job classes in the g
 		- Legendary (Level 35): [[Wraith]] (Ghost + Hero)
 		- Epic (Level 40): [[Specter]] (Wraith + Legend)
 		- Ultimate (Level 50): [[Poltergeist]] (Specter + Immortal)
-		- Intermediate (Level 10): [[Saboteur]] (Agent + Rogue), [[Scout]] (Agent + Sniper)
-		- Advanced (Level 15): [[Operative]] (Saboteur + Scout)
-		- Specialist (Level 20): [[Commando]] (Operative + Infiltrator)
-		- Expert (Level 25): [[Special Agent]] (Commando + Shadow Level 20)
-		- Master (Level 30): [[Elite Agent]] (Special Agent + Champion Level 30)
-		- Legendary (Level 35): [[Master Spy]] (Elite Agent + Hero)
-		- Epic (Level 40): [[Shadow Master]] (Master Spy + Legend)
-		- Ultimate (Level 50): [[Ghost Operative]] (Shadow Master + Immortal)
-		* Unlocks at Level 10 (combined with other classes): [[Rune Fencer]] (Warrior + Viking)
 	*  **Ranged Classes**
-	* **Archer**
-		* Basic (Level 5): [[Ranger]], [[Gunner]], [[Flintlock]], [[Fusilier]], [[Sniper]]
-		* Intermediate (Level 10): [[Ballista]] (Archer + Engineer), [[Canonneer]] (Archer + Gunner), [[Gun Mage]] (Archer + Black Mage)
-		* Advanced (Level 15): [[Marksman]] (Archer + Sniper)
-		* Specialist (Level 20): [[Sharpshooter]] (Marksman + Ballista)
-		* Expert (Level 25): [[Deadeye]] (Sharpshooter + Canonneer Level 20)
-		* Master (Level 30): [[Hawkeye]] (Deadeye + Champion Level 30)
-		* Legendary (Level 35): [[Eagle Eye]] (Hawkeye + Hero)
-		* Epic (Level 40): [[Falcon Eye]] (Eagle Eye + Legend)
-		* Ultimate (Level 50): [[Phoenix Eye]] (Falcon Eye + Immortal)
+		* **Archer**
+			* Basic (Level 5): [[Ranger]], [[Gunner]], [[Flintlock]], [[Fusilier]], [[Sniper]]
+			* Intermediate (Level 10): [[Ballista]] (Archer + Engineer), [[Canonneer]] (Archer + Gunner), [[Gun Mage]] (Archer + Black Mage)
+			* Advanced (Level 15): [[Marksman]] (Archer + Sniper)
+			* Specialist (Level 20): [[Sharpshooter]] (Marksman + Ballista)
+			* Expert (Level 25): [[Deadeye]] (Sharpshooter + Canonneer Level 20)
+			* Master (Level 30): [[Hawkeye]] (Deadeye + Champion Level 30)
+			* Legendary (Level 35): [[Eagle Eye]] (Hawkeye + Hero)
+			* Epic (Level 40): [[Falcon Eye]] (Eagle Eye + Legend)
+			* Ultimate (Level 50): [[Phoenix Eye]] (Falcon Eye + Immortal)
+	 ### TODO - Clean up below
 	* **Pet Handler Classes**
 		* *Beastmaster**
-		* Unlocks at Level 5: [[Puppetmaster]], [[Animist]], [[Wildkeeper]]
+			* Unlocks at Level 5: [[Puppetmaster]], [[Animist]], [[Wildkeeper]]
 	* **Trade and Commerce Classes**
-	* **Merchant**
-		* Unlocks at Level 5: [[Farmer]], [[Festival-Goer]], [[Fisherman]]
+		* **Merchant**
+			* Unlocks at Level 5: [[Farmer]], [[Festival-Goer]], [[Fisherman]]
 	* **Crafting Classes**
-	* **Alchemist**
-		* Unlocks at Level 5: [[Arcanist]], [[Blacksmith]], [[Tailor]], [[Tinker]], [[Chemist]]
-		* Unlocks at Level 10 (combined with other classes): [[Engineer]] (Alchemist + Blacksmith), [[Machinist]] (Alchemist + Tinker), [[Gadgeteer]] (Alchemist + Arcanist), [[Miller]] (Alchemist + Farmer)
-	* **Specialty Classes**
-	- **Stealth and Espionage**
-		- Unlocks at Level 5: [[Agent]] (Thief), [[Rogue]] (Thief), [[Sniper]] (Archer)
-		- Unlocks at Level 10: [[Sky Pirate]] (Thief + Corsair), [[Assassin]] (Agent + Rogue)
+		* **Alchemist**
+			* Unlocks at Level 5: [[Arcanist]], [[Blacksmith]], [[Tailor]], [[Tinker]], [[Chemist]]
+			* Unlocks at Level 10 (combined with other classes): [[Engineer]] (Alchemist + Blacksmith), [[Machinist]] (Alchemist + Tinker), [[Gadgeteer]] (Alchemist + Arcanist), [[Miller]] (Alchemist + Farmer)
 	- **Spiritual and Mystical**
 		- Unlocks at Level 5: [[Priest]] (White Mage), [[Bishop]] (Priest + Scholar), [[Shaman]] (Priest + Wildkeeper), [[Seer]] (White Mage), [[Warlock]] (Black Mage), [[Sorcerer]] (Black Mage), [[Necromancer]] (Black Mage)
 	- **Physical Combat Specialists**
