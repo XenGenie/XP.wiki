@@ -4,25 +4,46 @@ This document provides an organized overview of the various job classes in the g
   * **Warrior** 
     * Basic (Level 5): [[Samurai]], [[Viking]], [[Rune Fencer]]
     * Intermediate (Level 10): [[Dragoon]] (Warrior + Monk), [[Dark Knight]] (Warrior + Black Mage)
-    * Advanced (Level 15): 
-    * Specialist (Level 20): 
-    * Expert (Level 25): 
-    * Master (Level 30): 
-    * Legendary (Level 35): 
-    * Epic (Level 40): 
-    * Ultimate (Level 50): 
+    * Advanced (Level 15): [[Knight]] (Warrior + Paladin)
+    * Specialist (Level 20): [[Berserker]] (Warrior + Barbarian)
+    * Expert (Level 25): [[Gladiator]] (Warrior + Knight)
+    * Master (Level 30): [[Champion]] (Warrior + Gladiator)
+    * Legendary (Level 35): [[Hero]] (Warrior + Champion)
+    * Epic (Level 40): [[Legend]] (Warrior + Hero)
+    * Ultimate (Level 50): [[Immortal]] (Warrior + Legend)
 
   * **Monk** 
-    * Unlocks at Level 5: [[Master Monk]]
-    * Unlocks at Level 10 (combined with other classes): [[Dragoon]] (Monk + Warrior)
+    * Basic (Level 5): [[Master Monk]]
+    * Intermediate (Level 10): [[Dragoon]] (Monk + Warrior)
+    * Advanced (Level 15): [[Shaolin]] (Monk + Master Monk)
+    * Specialist (Level 20): [[Brawler]] (Monk + Shaolin)
+    * Expert (Level 25): [[Pugilist]] (Monk + Brawler)
+    * Master (Level 30): [[Boxer]] (Monk + Pugilist)
+    * Legendary (Level 35): [[Champion]] (Monk + Boxer)
+    * Epic (Level 40): [[Legend]] (Monk + Champion)
+    * Ultimate (Level 50): [[Immortal]] (Monk + Legend)
 
   * **Mage**
-    * Unlocks at Level 5: [[White Mage]], [[Black Mage]]
-    * Unlocks at Level 10 (combined with other classes): [[Red Mage]] (White Mage + Black Mage), [[Blue Mage]] (Mage + Beastmaster), [[Geomancer]] (Mage + Farmer)
+    * Basic (Level 5): [[White Mage]], [[Black Mage]]
+    * Intermediate (Level 10): [[Red Mage]] (White Mage + Black Mage), [[Blue Mage]] (Mage + Beastmaster), [[Geomancer]] (Mage + Farmer)
+    * Advanced (Level 15): [[Sorcerer]] (Mage + Red Mage)
+    * Specialist (Level 20): [[Wizard]] (Mage + Sorcerer)
+    * Expert (Level 25): [[Warlock]] (Mage + Wizard)
+    * Master (Level 30): [[Archmage]] (Mage + Warlock)
+    * Legendary (Level 35): [[Sage]] (Mage + Archmage)
+    * Epic (Level 40): [[Prophet]] (Mage + Sage)
+    * Ultimate (Level 50): [[Seer]] (Mage + Prophet)
 
   * **Thief** 
-    * Unlocks at Level 5: [[Agent]], [[Rogue]], [[Corsair]]
-    * Unlocks at Level 10 (combined with other classes): [[Sky Pirate]] (Thief + Corsair)
+    * Basic (Level 5): [[Agent]], [[Rogue]], [[Corsair]]
+    * Intermediate (Level 10): [[Sky Pirate]] (Thief + Corsair)
+    * Advanced (Level 15): [[Assassin]] (Thief + Agent)
+    * Specialist (Level 20): [[Ninja]] (Thief + Assassin)
+    * Expert (Level 25): [[Shadow]] (Thief + Ninja)
+    * Master (Level 30): [[Phantom]] (Thief + Shadow)
+    * Legendary (Level 35): [[Ghost]] (Thief + Phantom)
+    * Epic (Level 40): [[Wraith]] (Thief + Ghost)
+    * Ultimate (Level 50): [[Specter]] (Thief + Wraith)
 
 * **Support Classes**
   * **White Mage**
