@@ -121,4 +121,5 @@
 * [[Songstress]] - Uses the power of song to inspire allies and demoralize enemies. Known for their ability to provide various buffs and debuffs.
 * [[Viking]] - A powerful warrior who excels in close combat. Known for their high attack power and durability.
 * [[Warmage]] - Combines magic with physical attacks. Known for their versatility and ability to adapt to different situations.
-
+* [[Mage Classes]] - A group of classes that specialize in using magic abilities.
+* [[Grouped Classes]] - A collection of classes grouped by their characteristics and abilities.
