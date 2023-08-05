@@ -113,11 +113,11 @@
 * [[Priest]] - Uses divine magic to heal allies and provide support. Known for their high healing abilities and ability to remove negative status effects.
 * [[Seeq/War-chief]] - A powerful warrior who leads others into battle. Known for their high attack power and leadership abilities.
 * [[Parivir]] - A warrior who excels in using various weapons. Known for their versatility and high attack power.
-* [[Necromancer]]
-* [[Netherseer/Hell Knight]]
-* [[Ninja/Assassin]]
-* [[Onion Knight]] - has no [[abilities]], but can equip special equipment and various [[abilities]] based on other jobs.
-* [[Psychicer]]
+* [[Necromancer]] - Uses dark magic to summon and control undead creatures. Known for their ability to manipulate the forces of life and death.
+* [[Netherseer/Hell Knight]] - Uses dark powers to smite enemies. Known for their high attack power and ability to withstand heavy attacks.
+* [[Ninja/Assassin]] - Uses stealth and precision to eliminate enemies. Known for their agility, stealth, and ability to deal high damage to single targets.
+* [[Onion Knight]] - A versatile class that has no specific abilities, but can equip special equipment and various abilities based on other jobs.
+* [[Psychicer]] - Uses psychic abilities to manipulate the battlefield. Known for their ability to predict enemy actions and manipulate the minds of their enemies.
 * [[Songstress]]
 * [[Viking]]
 * [[Warmage]]
