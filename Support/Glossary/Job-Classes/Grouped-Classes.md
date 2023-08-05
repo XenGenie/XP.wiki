@@ -48,20 +48,49 @@ This document provides an organized overview of the various job classes in the g
 * **Support Classes**
   * Note: Additional classes or advancements beyond Level 10 will be added in future updates.
   * **White Mage**
-    * Unlocks at Level 5: [[Bard]], [[Dancer]], [[Priest]], [[Seer]]
-    * Unlocks at Level 10 (combined with other classes): [[Red Mage]] (White Mage + Black Mage)
+    * Basic (Level 5): [[Bard]], [[Dancer]], [[Priest]], [[Seer]]
+    * Intermediate (Level 10): [[Red Mage]] (White Mage + Black Mage), [[Cleric]] (White Mage + Priest)
+    * Advanced (Level 15): [[Bishop]] (Cleric + Bard)
+    * Specialist (Level 20): [[Archbishop]] (Bishop + Seer)
+    * Expert (Level 25): [[Cardinal]] (Archbishop + Red Mage Level 20)
+    * Master (Level 30): [[Pope]] (Cardinal + Paladin Level 30)
+    * Legendary (Level 35): [[Saint]] (Pope + Hero)
+    * Epic (Level 40): [[Angel]] (Saint + Legend)
+    * Ultimate (Level 50): [[Seraph]] (Angel + Immortal)
 
   * **Black Mage**
-    * Unlocks at Level 5: [[Warlock]], [[Sorcerer]], [[Necromancer]]
-    * Unlocks at Level 10 (combined with other classes): [[Red Mage]] (Black Mage + White Mage), [[Dark Knight]] (Black Mage + Warrior)
+    * Basic (Level 5): [[Warlock]], [[Sorcerer]], [[Necromancer]]
+    * Intermediate (Level 10): [[Red Mage]] (Black Mage + White Mage), [[Dark Knight]] (Black Mage + Warrior)
+    * Advanced (Level 15): [[Wizard]] (Black Mage + Sorcerer)
+    * Specialist (Level 20): [[Archmage]] (Wizard + Warlock)
+    * Expert (Level 25): [[Magus]] (Archmage + Red Mage Level 20)
+    * Master (Level 30): [[Sorcerer Supreme]] (Magus + Champion Level 30)
+    * Legendary (Level 35): [[Warlock King]] (Sorcerer Supreme + Hero)
+    * Epic (Level 40): [[Demon]] (Warlock King + Legend)
+    * Ultimate (Level 50): [[Archdemon]] (Demon + Immortal)
 
   * **Thief**
-    * Unlocks at Level 5: [[Agent]], [[Rogue]], [[Corsair]]
-    * Unlocks at Level 10 (combined with other classes): [[Sky Pirate]] (Thief + Corsair)
+    * Basic (Level 5): [[Agent]], [[Rogue]], [[Corsair]]
+    * Intermediate (Level 10): [[Sky Pirate]] (Thief + Corsair), [[Assassin]] (Thief + Agent)
+    * Advanced (Level 15): [[Shadow]] (Thief + Assassin)
+    * Specialist (Level 20): [[Ninja]] (Shadow + Sky Pirate)
+    * Expert (Level 25): [[Phantom]] (Ninja + Shadow Level 20)
+    * Master (Level 30): [[Ghost]] (Phantom + Champion Level 30)
+    * Legendary (Level 35): [[Wraith]] (Ghost + Hero)
+    * Epic (Level 40): [[Specter]] (Wraith + Legend)
+    * Ultimate (Level 50): [[Poltergeist]] (Specter + Immortal)
 
-* **Tank Classes**
-  * **Warrior**
-    * Unlocks at Level 5: [[Dark Knight]], [[Paladin]]
+* **Specialty Classes**
+  - **Stealth and Espionage**
+    - Basic (Level 5): [[Agent]] (Thief), [[Rogue]] (Thief), [[Sniper]] (Archer)
+    - Intermediate (Level 10): [[Sky Pirate]] (Thief + Corsair), [[Assassin]] (Agent + Rogue)
+    - Advanced (Level 15): [[Spy]] (Agent + Assassin)
+    - Specialist (Level 20): [[Infiltrator]] (Spy + Ninja)
+    - Expert (Level 25): [[Shadow]] (Infiltrator + Phantom Level 20)
+    - Master (Level 30): [[Ghost]] (Shadow + Champion Level 30)
+    - Legendary (Level 35): [[Wraith]] (Ghost + Hero)
+    - Epic (Level 40): [[Specter]] (Wraith + Legend)
+    - Ultimate (Level 50): [[Poltergeist]] (Specter + Immortal)
     * Unlocks at Level 10 (combined with other classes): [[Rune Fencer]] (Warrior + Viking)
 
 * **Ranged Classes**
