@@ -42,26 +42,6 @@ This document provides an organized overview of the various job classes in the g
 		* Ultimate (Level 50): [[Poltergeist]] (Specter + Immortal) 
 * ### Support Classes
 	Note: Additional classes or advancements beyond Level 10 will be added in future updates.
-	* **White Mage**
-		* Basic (Level 5): [[Bard]], [[Dancer]], [[Priest]], [[Seer]]
-		* Intermediate (Level 10): [[Red Mage]] (White Mage + Black Mage), [[Cleric]] (White Mage + Priest)
-		* Advanced (Level 15): [[Bishop]] (Cleric + Bard)
-		* Specialist (Level 20): [[Archbishop]] (Bishop + Seer)
-		* Expert (Level 25): [[Cardinal]] (Archbishop + Red Mage Level 20)
-		* Master (Level 30): [[Pope]] (Cardinal + Paladin Level 30)
-		* Legendary (Level 35): [[Saint]] (Pope + Hero)
-		* Epic (Level 40): [[Angel]] (Saint + Legend)
-		* Ultimate (Level 50): [[Seraph]] (Angel + Immortal)
-	* **Black Mage**
-		* Basic (Level 5): [[Warlock]], [[Sorcerer]], [[Necromancer]]
-		* Intermediate (Level 10): [[Red Mage]] (Black Mage + White Mage), [[Dark Knight]] (Black Mage + Warrior)
-		* Advanced (Level 15): [[Wizard]] (Black Mage + Sorcerer)
-		* Specialist (Level 20): [[Archmage]] (Wizard + Warlock)
-		* Expert (Level 25): [[Magus]] (Archmage + Red Mage Level 20)
-		* Master (Level 30): [[Sorcerer Supreme]] (Magus + Champion Level 30)
-		* Legendary (Level 35): [[Warlock King]] (Sorcerer Supreme + Hero)
-		* Epic (Level 40): [[Demon]] (Warlock King + Legend)
-		* Ultimate (Level 50): [[Archdemon]] (Demon + Immortal)
 	- **Stealth and Espionage**
 		- Basic (Level 5): [[Agent]] (Thief), [[Rogue]] (Thief), [[Sniper]] (Archer)
 		- Intermediate (Level 10): [[Sky Pirate]] (Thief + Corsair), [[Assassin]] (Agent + Rogue)
