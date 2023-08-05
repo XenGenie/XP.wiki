@@ -1,18 +1,18 @@
 This document provides an organized overview of the various job classes in the game. Each class is grouped under a specific category based on their core characteristics and abilities.
 
-* ## Basic Classes
-  * ### Warrior
-    * Basic (Level 5): [[Samurai]], [[Viking]], [[Rune Fencer]]
-    * Intermediate (Level 10): [[Dragoon]] (Warrior + Monk), [[Dark Knight]] (Warrior + Black Mage)
-    * Advanced (Level 15): [[Knight]] (Warrior + Paladin)
-    * Specialist (Level 20): [[Berserker]] (Warrior + Barbarian)
-    * Expert (Level 25): [[Gladiator]] (Warrior + Knight + Monk Level 20 + Mage Level 15)
-    * Master (Level 30): [[Champion]] (Gladiator + Warlock + Archmage Level 30 + Thief Level 25)
-    * Legendary (Level 35): [[Hero]] (Champion + Phantom)
-    * Epic (Level 40): [[Legend]] (Hero + Pugilist)
-    * Ultimate (Level 50): [[Immortal]] (Legend + Seer)
+## Basic Classes
+  ### Warrior
+  * Basic (Level 5): [[Samurai]], [[Viking]], [[Rune Fencer]]
+  * Intermediate (Level 10): [[Dragoon]] (Warrior + Monk), [[Dark Knight]] (Warrior + Black Mage)
+  * Advanced (Level 15): [[Knight]] (Warrior + Paladin)
+  * Specialist (Level 20): [[Berserker]] (Warrior + Barbarian)
+  * Expert (Level 25): [[Gladiator]] (Warrior + Knight + Monk Level 20 + Mage Level 15)
+  * Master (Level 30): [[Champion]] (Gladiator + Warlock + Archmage Level 30 + Thief Level 25)
+  * Legendary (Level 35): [[Hero]] (Champion + Phantom)
+  * Epic (Level 40): [[Legend]] (Hero + Pugilist)
+  * Ultimate (Level 50): [[Immortal]] (Legend + Seer)
 
-  * ## Monk
+### Monk
     * Basic (Level 5): [[Master Monk]]
     * Intermediate (Level 10): [[Dragoon]] (Monk + Warrior)
     * Advanced (Level 15): [[Shaolin]] (Monk + Master Monk)
