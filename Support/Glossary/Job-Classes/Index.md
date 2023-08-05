@@ -48,11 +48,11 @@
 * [[Miller]] - Specializes in grain processing. Can produce flour and other grain products.
 * [[Mime]] - Copies the last action by an ally. Can mimic the abilities of other classes.
 * [[Monk]] - Fights with bare hands and chakra. Known for their high physical strength and healing abilities.
-* [[Monk/Champion]]
-* [[Morpher]]
-* [[Mystic/Oracle]]
-* [[Ninja]] - Throws items to cause damage
-* [[Oracle]]
+* [[Monk/Champion]] - A champion among monks. Known for their exceptional physical strength and healing abilities.
+* [[Morpher]] - Can transform into different forms. Can adapt to different situations by changing their form.
+* [[Mystic/Oracle]] - Uses mystical powers to predict and manipulate the future. Can use their powers to gain strategic advantages.
+* [[Ninja]] - Throws items to cause damage. Known for their agility, stealth, and precision.
+* [[Oracle]] - Uses divine powers to predict the future. Can use their predictions to guide their actions and strategies.
 * [[Orator/Mediator]]
 * [[Paladin]] - Combines physical strength with white magic and can cover allies.
 * [[Pirate]]
