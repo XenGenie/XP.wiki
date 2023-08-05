@@ -38,11 +38,11 @@
 * [[Lady Luck]] - Uses luck-based skills to manipulate the game. Can use various abilities that have random effects.
 * [[Lanista]] - Trains and manages gladiators. Can improve the abilities of gladiator class characters.
 * [[Machinist]] - Uses various machines and gadgets to attack enemies or support allies. Known for their technical knowledge and versatility.
-* [[Magic Knight]] - Combines black magic and physical attacks
-* [[Magus]]
-* [[Mascot]]
-* [[Master]]
-* [[Master Monk]]
+* [[Magic Knight]] - Combines black magic and physical attacks. Known for their versatility and ability to adapt to different situations.
+* [[Magus]] - A master of magic. Can cast powerful spells and has a deep understanding of magical theory.
+* [[Mascot]] - Inspires and motivates allies. Can boost the morale of the team and provide passive buffs.
+* [[Master]] - A veteran warrior. Has mastered various combat techniques and can deal heavy damage to enemies.
+* [[Master Monk]] - A master of martial arts. Can use powerful physical attacks and has a high level of agility and strength.
 * [[Mediator/Trainer]]
 * [[Merchant]]
 * [[Miller]]
