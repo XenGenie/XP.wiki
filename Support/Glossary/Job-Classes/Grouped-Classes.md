@@ -1,4 +1,7 @@
+This file provides a categorization of the various job classes in the game. Each class is grouped under a specific class tree based on its characteristics and abilities.
+
 * **Basic Class Group**
+  * This group includes the basic classes that players can choose when they start the game.
   * [[Novice Mage]]
   * [[Squire]]
   * [[Rookie]]
@@ -6,6 +9,7 @@
   * [[Apprentice]]
 
 * **Warrior Class Tree**
+  * This tree includes classes that specialize in physical combat and melee attacks.
   * **Basic Warrior Classes**
     * [[Fighter]]
     * [[Gladiator]]
@@ -35,6 +39,7 @@
     * [[Warrior of Light]]
 
 * **Magic Class Tree**
+  * This tree includes classes that specialize in magic attacks and spells.
   * **Basic Magic Users**
     * [[Black Mage]]
     * [[White Mage]]
@@ -62,6 +67,7 @@
     * [[Witch of the Coven]]
 
 * **Ranged Class Tree**
+  * This tree includes classes that specialize in ranged attacks.
   * **Basic Ranged Classes**
     * [[Archer]]
   * **Gun Users**
@@ -76,6 +82,7 @@
     * [[Sniper/Assassin]]
 
 * **Artisan Class Tree**
+  * This tree includes classes that specialize in crafting and creating items.
   * **Basic Crafters and Artisans**
     * [[Alchemist]]
     * [[Arcanist]]
@@ -90,6 +97,7 @@
     * [[Miller]]
 
 * **Beast Class Tree**
+  * This tree includes classes that specialize in handling and controlling beasts.
   * **Basic Beast Handlers**
     * [[Animist]]
     * [[Beastmaster]]
@@ -98,12 +106,14 @@
     * [[Wildkeeper]]
 
 * **Trade and Commerce Class Tree**
+  * This tree includes classes that specialize in trading and commerce activities.
   * [[Merchant]]
   * [[Farmer]]
   * [[Festival-Goer]]
   * [[Fisherman]]
 
 * **Miscellaneous Class Tree**
+  * This tree includes classes that do not fit into the other categories.
   * [[Mime]]
   * [[Priest]]
   * [[Bishop]]
@@ -117,4 +127,4 @@
   * [[Warrior of Light]]
   * [[Windwalker]]
 
-Note that I've removed duplicate classes and placed some classes into more fitting categories.
+Note: Some classes may appear in more than one category because they have abilities that fit into multiple categories. The categorization is based on the primary abilities of each class.
