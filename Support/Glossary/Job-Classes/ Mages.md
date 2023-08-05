@@ -1,1 +1,0 @@
-Mages in our application are characters that specialize in using magic abilities. They can cast spells to manipulate the game environment, attack enemies, or support their allies. Mages can be further specialized into various subclasses such as Black Mages, White Mages, Red Mages, etc., each with their unique abilities and characteristics.
