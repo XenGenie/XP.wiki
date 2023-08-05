@@ -18,10 +18,10 @@ This document provides an organized overview of the various job classes in the g
     * Advanced (Level 15): [[Shaolin]] (Monk + Master Monk)
     * Specialist (Level 20): [[Brawler]] (Monk + Shaolin)
     * Expert (Level 25): [[Pugilist]] (Monk + Brawler)
-    * Master (Level 30): [[Boxer]] (Monk + Pugilist)
-    * Legendary (Level 35): [[Champion]] (Monk + Boxer)
-    * Epic (Level 40): [[Legend]] (Monk + Champion)
-    * Ultimate (Level 50): [[Immortal]] (Monk + Legend)
+    * Master (Level 30): [[Boxer]] (Pugilist)
+    * Legendary (Level 35): [[Champion]] (Boxer)
+    * Epic (Level 40): [[Legend]] (Champion)
+    * Ultimate (Level 50): [[Immortal]] (Legend)
 
   * **Mage**
     * Basic (Level 5): [[White Mage]], [[Black Mage]]
@@ -29,10 +29,10 @@ This document provides an organized overview of the various job classes in the g
     * Advanced (Level 15): [[Sorcerer]] (Mage + Red Mage)
     * Specialist (Level 20): [[Wizard]] (Mage + Sorcerer)
     * Expert (Level 25): [[Warlock]] (Mage + Wizard)
-    * Master (Level 30): [[Archmage]] (Mage + Warlock)
-    * Legendary (Level 35): [[Sage]] (Mage + Archmage)
-    * Epic (Level 40): [[Prophet]] (Mage + Sage)
-    * Ultimate (Level 50): [[Seer]] (Mage + Prophet)
+    * Master (Level 30): [[Archmage]] (Warlock)
+    * Legendary (Level 35): [[Sage]] (Archmage)
+    * Epic (Level 40): [[Prophet]] (Sage)
+    * Ultimate (Level 50): [[Seer]] (Prophet)
 
   * **Thief** 
     * Basic (Level 5): [[Agent]], [[Rogue]], [[Corsair]]
@@ -40,10 +40,10 @@ This document provides an organized overview of the various job classes in the g
     * Advanced (Level 15): [[Assassin]] (Thief + Agent)
     * Specialist (Level 20): [[Ninja]] (Thief + Assassin)
     * Expert (Level 25): [[Shadow]] (Thief + Ninja)
-    * Master (Level 30): [[Phantom]] (Thief + Shadow)
-    * Legendary (Level 35): [[Ghost]] (Thief + Phantom)
-    * Epic (Level 40): [[Wraith]] (Thief + Ghost)
-    * Ultimate (Level 50): [[Specter]] (Thief + Wraith)
+    * Master (Level 30): [[Phantom]] (Shadow)
+    * Legendary (Level 35): [[Ghost]] (Phantom)
+    * Epic (Level 40): [[Wraith]] (Ghost)
+    * Ultimate (Level 50): [[Specter]] (Wraith)
 
 * **Support Classes**
   * **White Mage**
