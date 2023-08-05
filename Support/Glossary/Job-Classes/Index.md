@@ -63,11 +63,11 @@
 * [[Ravager]] - A powerful warrior who excels in causing destruction. Known for their high attack power and destructive abilities.
 * [[Red Mage]] - A versatile character that can use both black and white magic. Can use these abilities to attack enemies and heal allies.
 * [[Red Wizard]] - An advanced form of the Red Mage. Can cast more powerful spells and has a deeper understanding of magic.
-* [[Runeseeker]]
-* [[Sage]]
-* [[Samurai]] - Throws money at enemy to cause damage
-* [[Scholar]] - Can look at enemy statistics
-* [[Seer]]
+* [[Runeseeker]] - Uses ancient runes to cast spells. Can use different runes for different effects.
+* [[Sage]] - A wise character that has a deep understanding of magic and history. Can use their knowledge to provide strategic advantages.
+* [[Samurai]] - A warrior who excels in swordsmanship. Can use their skills to deal heavy damage to enemies.
+* [[Scholar]] - A character that specializes in studying and understanding the world. Can use their knowledge to analyze enemies and provide strategic advice.
+* [[Seer]] - Uses psychic abilities to predict the future. Can use their predictions to guide their actions and strategies.
 * [[Pirate]]
 * [[Skyseer/Heaven Knight]]
 * [[Sniper]]
