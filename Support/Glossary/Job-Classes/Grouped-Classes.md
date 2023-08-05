@@ -84,7 +84,6 @@ This document provides an organized overview of the various job classes in the g
 			* Legendary (Level 35): [[Eagle Eye]] (Hawkeye + Hero)
 			* Epic (Level 40): [[Falcon Eye]] (Eagle Eye + Legend)
 			* Ultimate (Level 50): [[Phoenix Eye]] (Falcon Eye + Immortal)
-	 ### TODO - Clean up below
 	* **Pet Handler Classes**
 		* *Beastmaster**
 			* Basic (Level 5): [[Puppetmaster]], [[Animist]], [[Wildkeeper]]
@@ -118,6 +117,7 @@ This document provides an organized overview of the various job classes in the g
 			* Legendary (Level 35): [[Elder Artisan]] (Grand Artisan + Hero)
 			* Epic (Level 40): [[Mythical Artisan]] (Elder Artisan + Legend)
 			* Ultimate (Level 50): [[Divine Artisan]] (Mythical Artisan + Immortal)
+	 ### TODO - Clean up below
 	- **Spiritual and Mystical**
 		- Unlocks at Level 5: [[Priest]] (White Mage), [[Bishop]] (Priest + Scholar), [[Shaman]] (Priest + Wildkeeper), [[Seer]] (White Mage), [[Warlock]] (Black Mage), [[Sorcerer]] (Black Mage), [[Necromancer]] (Black Mage)
 	- **Physical Combat Specialists**
