@@ -1,5 +1,4 @@
 ```mermaid
-```mermaid
 graph TB
     A[Basic Class]
     B[Intermediate Class]
