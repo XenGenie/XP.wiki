@@ -1,7 +1,7 @@
 This document provides an organized overview of the various job classes in the game. Each class is grouped under a specific category based on their core characteristics and abilities.
 
-* ### Basic Classes
-  * **Warrior** 
+* ## Basic Classes
+  * ### Warrior
     * Basic (Level 5): [[Samurai]], [[Viking]], [[Rune Fencer]]
     * Intermediate (Level 10): [[Dragoon]] (Warrior + Monk), [[Dark Knight]] (Warrior + Black Mage)
     * Advanced (Level 15): [[Knight]] (Warrior + Paladin)
@@ -11,13 +11,8 @@ This document provides an organized overview of the various job classes in the g
     * Legendary (Level 35): [[Hero]] (Champion + Phantom)
     * Epic (Level 40): [[Legend]] (Hero + Pugilist)
     * Ultimate (Level 50): [[Immortal]] (Legend + Seer)
-    * Godlike (Level 60): [[Titan]] (Immortal + Legend Level 50 + Hero Level 45)
-    * Mythical (Level 70): [[Olympian]] (Titan + Immortal Level 60 + Legend Level 55)
-    * Celestial (Level 80): [[Asgardian]] (Olympian + Titan Level 70 + Immortal Level 65)
-    * Divine (Level 90): [[Primordial]] (Asgardian + Olympian Level 80 + Titan Level 75)
-    * Eternal (Level 100): [[Eternal Warrior]] (Primordial + Asgardian Level 90 + Olympian Level 85)
 
-  * **Monk** 
+  * ## Monk
     * Basic (Level 5): [[Master Monk]]
     * Intermediate (Level 10): [[Dragoon]] (Monk + Warrior)
     * Advanced (Level 15): [[Shaolin]] (Monk + Master Monk)
@@ -28,7 +23,7 @@ This document provides an organized overview of the various job classes in the g
     * Epic (Level 40): [[Legend]] (Champion)
     * Ultimate (Level 50): [[Immortal]] (Legend)
 
-  * **Mage**
+  * ## Mage
     * Basic (Level 5): [[White Mage]], [[Black Mage]]
     * Intermediate (Level 10): [[Red Mage]] (White Mage + Black Mage), [[Blue Mage]] (Mage + Beastmaster), [[Geomancer]] (Mage + Farmer)
     * Advanced (Level 15): [[Sorcerer]] (Mage + Red Mage)
@@ -39,7 +34,7 @@ This document provides an organized overview of the various job classes in the g
     * Epic (Level 40): [[Prophet]] (Sage)
     * Ultimate (Level 50): [[Oracle]] (Prophet)
 
-  * **Thief**
+  * ## Thief
     * Basic (Level 5): [[Agent]], [[Rogue]], [[Corsair]]
     * Intermediate (Level 10): [[Sky Pirate]] (Thief + Corsair), [[Assassin]] (Thief + Agent)
     * Advanced (Level 15): [[Shadow]] (Thief + Assassin)
@@ -48,17 +43,10 @@ This document provides an organized overview of the various job classes in the g
     * Master (Level 30): [[Ghost]] (Phantom + Champion Level 30)
     * Legendary (Level 35): [[Wraith]] (Ghost + Hero)
     * Epic (Level 40): [[Specter]] (Wraith + Legend)
-    * Ultimate (Level 50): [[Poltergeist]] (Specter + Immortal)
-    * Advanced (Level 15): [[Shadow]] (Thief + Assassin)
-    * Specialist (Level 20): [[Ninja]] (Shadow + Sky Pirate)
-    * Expert (Level 25): [[Phantom]] (Ninja + Shadow Level 20)
-    * Master (Level 30): [[Ghost]] (Phantom + Champion Level 30)
-    * Legendary (Level 35): [[Wraith]] (Ghost + Hero)
-    * Epic (Level 40): [[Specter]] (Wraith + Legend)
-    * Ultimate (Level 50): [[Poltergeist]] (Specter + Immortal)
+    * Ultimate (Level 50): [[Poltergeist]] (Specter + Immortal) 
 
-* **Support Classes**
-  * Note: Additional classes or advancements beyond Level 10 will be added in future updates.
+* ### Support Classes
+	Note: Additional classes or advancements beyond Level 10 will be added in future updates.
   * **White Mage**
     * Basic (Level 5): [[Bard]], [[Dancer]], [[Priest]], [[Seer]]
     * Intermediate (Level 10): [[Red Mage]] (White Mage + Black Mage), [[Cleric]] (White Mage + Priest)
@@ -76,7 +64,6 @@ This document provides an organized overview of the various job classes in the g
     * Legendary (Level 35): [[Saint]] (Pope + Hero)
     * Epic (Level 40): [[Angel]] (Saint + Legend)
     * Ultimate (Level 50): [[Seraph]] (Angel + Immortal)
-
   * **Black Mage**
     * Basic (Level 5): [[Warlock]], [[Sorcerer]], [[Necromancer]]
     * Intermediate (Level 10): [[Red Mage]] (Black Mage + White Mage), [[Dark Knight]] (Black Mage + Warrior)
@@ -94,10 +81,6 @@ This document provides an organized overview of the various job classes in the g
     * Legendary (Level 35): [[Warlock King]] (Sorcerer Supreme + Hero)
     * Epic (Level 40): [[Demon]] (Warlock King + Legend)
     * Ultimate (Level 50): [[Archdemon]] (Demon + Immortal)
-
-  * 
-
-* **Specialty Classes**
   - **Stealth and Espionage**
     - Basic (Level 5): [[Agent]] (Thief), [[Rogue]] (Thief), [[Sniper]] (Archer)
     - Intermediate (Level 10): [[Sky Pirate]] (Thief + Corsair), [[Assassin]] (Agent + Rogue)
@@ -109,8 +92,8 @@ This document provides an organized overview of the various job classes in the g
     - Epic (Level 40): [[Specter]] (Wraith + Legend)
     - Ultimate (Level 50): [[Poltergeist]] (Specter + Immortal)
     * Unlocks at Level 10 (combined with other classes): [[Rune Fencer]] (Warrior + Viking)
-
-* **Ranged Classes**
+    
+  *  **Ranged Classes**
   * **Archer**
     * Basic (Level 5): [[Ranger]], [[Gunner]], [[Flintlock]], [[Fusilier]], [[Sniper]]
     * Intermediate (Level 10): [[Ballista]] (Archer + Engineer), [[Canonneer]] (Archer + Gunner), [[Gun Mage]] (Archer + Black Mage)
@@ -121,15 +104,12 @@ This document provides an organized overview of the various job classes in the g
     * Legendary (Level 35): [[Eagle Eye]] (Hawkeye + Hero)
     * Epic (Level 40): [[Falcon Eye]] (Eagle Eye + Legend)
     * Ultimate (Level 50): [[Phoenix Eye]] (Falcon Eye + Immortal)
-
-* **Pet Handler Classes**
-  * **Beastmaster**
+  * **Pet Handler Classes**
+    * *Beastmaster**
     * Unlocks at Level 5: [[Puppetmaster]], [[Animist]], [[Wildkeeper]]
-
 * **Trade and Commerce Classes**
   * **Merchant**
     * Unlocks at Level 5: [[Farmer]], [[Festival-Goer]], [[Fisherman]]
-
 * **Crafting Classes**
   * **Alchemist**
     * Unlocks at Level 5: [[Arcanist]], [[Blacksmith]], [[Tailor]], [[Tinker]], [[Chemist]]
