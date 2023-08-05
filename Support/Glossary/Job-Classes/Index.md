@@ -98,10 +98,11 @@
 * [[Dragonkin/Dragoner]] - Specializes in dragon slaying. Can use their skills to deal heavy damage to dragons.
 * [[Dragoon/Lancer]] - Uses spears and jump attacks. Known for their high mobility and aerial attacks.
 * [[Evoker]] - Summons powerful creatures to fight. Can call upon different creatures for different effects.
-* [[Fell Knight/Dark Knight]]
-* [[Fencer]]
-* [[Fisherman]]
-* [[Flintlock]]
+* [[Evoker]] - Summons powerful creatures to fight. Can call upon different creatures for different effects.
+* [[Fell Knight/Dark Knight]] - Uses dark powers to smite enemies. Known for their high attack power and ability to withstand heavy attacks.
+* [[Fencer]] - Excels in swordplay. Known for their agility, precision, and ability to parry enemy attacks.
+* [[Fisherman]] - Specializes in fishing. Can catch various types of fish for resources or use in cooking.
+* [[Flintlock]] - Uses flintlock firearms. Known for their long-range attacks and high damage output.
 * [[Floral Fallal]]
 * [[Freelancer]]
 * [[Full Throttle]]
