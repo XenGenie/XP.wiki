@@ -103,11 +103,11 @@
 * [[Fencer]] - Excels in swordplay. Known for their agility, precision, and ability to parry enemy attacks.
 * [[Fisherman]] - Specializes in fishing. Can catch various types of fish for resources or use in cooking.
 * [[Flintlock]] - Uses flintlock firearms. Known for their long-range attacks and high damage output.
-* [[Floral Fallal]]
-* [[Freelancer]]
-* [[Full Throttle]]
-* [[Fusilier]]
-* [[Agent]]
+* [[Floral Fallal]] - Uses the power of nature to attack enemies and heal allies. Known for their versatility and ability to adapt to different situations.
+* [[Freelancer]] - A jack of all trades. Can learn and use abilities from various other classes.
+* [[Full Throttle]] - Uses high-speed attacks to overwhelm enemies. Known for their high attack speed and mobility.
+* [[Fusilier]] - Specializes in using firearms. Known for their long-range attacks and high damage output.
+* [[Agent]] - Uses stealth and deception to confuse enemies. Known for their agility and ability to evade attacks.
 * [[Bishop]]
 * [[Black Belt]]
 * [[Priest]]
