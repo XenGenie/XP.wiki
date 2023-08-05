@@ -33,11 +33,11 @@
 * [[Holy Knight]] - Uses holy power to smite enemies and protect allies. Known for their high defense and healing abilities.
 * [[Hunter]] - Specializes in tracking and trapping. Can use various traps and tracking skills to control the battlefield.
 * [[Illusionist]] - Uses illusions to confuse enemies. Can create illusions to distract enemies or hide allies.
-* [[Juggler]]
-* [[Knight]] - Physical class that relies exclusively on high defense and attack.
-* [[Lady Luck]]
-* [[Lanista]]
-* [[Machinist]]
+* [[Juggler]] - Uses juggling skills to distract enemies and perform attacks. Known for their agility and dexterity.
+* [[Knight]] - Physical class that relies exclusively on high defense and attack. Known for their ability to withstand heavy attacks and protect allies.
+* [[Lady Luck]] - Uses luck-based skills to manipulate the game. Can use various abilities that have random effects.
+* [[Lanista]] - Trains and manages gladiators. Can improve the abilities of gladiator class characters.
+* [[Machinist]] - Uses various machines and gadgets to attack enemies or support allies. Known for their technical knowledge and versatility.
 * [[Magic Knight]] - Combines black magic and physical attacks
 * [[Magus]]
 * [[Mascot]]
